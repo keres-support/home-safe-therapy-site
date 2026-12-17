@@ -92,6 +92,7 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 .tick ul{display:flex;flex:none}.tick li{display:flex;align-items:center;font:800 clamp(21px,1.9vw,27px)/1 Gabarito,sans-serif;padding:21px 0;white-space:nowrap}
 .tick li::after{content:"";width:18px;height:18px;margin-inline:30px;background:var(--teal);clip-path:var(--house)}
 @media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}.hero .copy{padding-block:26px 0}.hero .who{font-size:17px}h1{margin:12px 0 18px -.04em;font-size:clamp(66px,19.5vw,150px)}.hero .go{margin-top:22px}.fig{min-height:0;height:auto;aspect-ratio:1/.93;max-width:620px;width:100%;margin:10px auto 0}.fig .house{left:6%;right:4%;top:0}.fig img{width:112%}.badge{width:112px;height:112px;left:-6px;bottom:16px}.badge i{width:38px}}
+@media(max-width:900px){.hero .copy{display:contents}.hero .who{order:1;padding-top:22px}.hero h1{order:2;font-size:clamp(54px,15.5vw,120px);margin-bottom:6px}.fig{order:3;aspect-ratio:1/.8;margin-top:4px}.fig img{width:95%;transform:translateX(-50%)}@keyframes nik{from{transform:translate(-50%,60%);opacity:0}}.hero .lead{order:4;margin-top:22px}.hero .go{order:5;margin-bottom:44px}}
 @media(max-width:480px){.hero .go .btn{width:100%}.hero .go a:not(.btn){padding:2px 0}}
 </style>
 <section class="hero"><div class="in">
@@ -150,6 +151,20 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 </div></section>
 
 <style>
+.film{background:var(--paper);padding-bottom:clamp(72px,10vw,150px)}
+.film .wr{position:relative}
+.film .fr{position:relative;height:min(86vh,880px);overflow:hidden;transform-origin:50% 0;transform:scale(var(--fs,1));border-radius:calc(var(--fr,0)*1px);background:#d9d4cc}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+.film .cap{position:absolute;right:max(20px,4vw);bottom:clamp(28px,4vw,64px);width:min(560px,calc(100% - 40px));background:var(--sun);color:var(--navy);padding:clamp(26px,3vw,46px);border-radius:16px;box-shadow:0 24px 60px #131c3a40}
+.film h2{font-size:clamp(42px,5vw,82px)}.film .cap p{margin-top:16px;font-size:20px}
+@media(max-width:700px){.film .fr{height:auto;aspect-ratio:4/5}.film .cap{position:relative;right:auto;bottom:auto;width:auto;margin:-72px 16px 0}}
+</style>
+<section class="film" aria-labelledby="film-h"><div class="wr">
+  <div class="fr" id="film"><video data-src="media/film-kitchen.mp4" data-src-m="media/film-kitchen-m.mp4" poster="media/film-kitchen.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+  <div class="cap"><h2 id="film-h">Breakfast, made by you.</h2><p>That’s the kind of goal Nikki works on: the everyday things you want back, practiced in your own kitchen.</p></div>
+</div></section>
+
+<style>
 .serv{background:var(--sun)}
 .serv h2{max-width:9em}
 .sv{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,110px);margin-top:clamp(40px,5vw,72px)}
@@ -176,13 +191,13 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
   <h2>What Nikki can help with</h2>
   <div class="sv">
   <ol id="svl">
-    <li class="on"><span class="no" aria-hidden="true">01</span><h3>Daily living skills</h3><p>Hands-on training in dressing, grooming, cooking and running the house, so the everyday stuff feels doable and safe.</p><img class="pic" src="img/hand-therapy.webp" width="1266" height="707" alt="" loading="lazy" style="object-position:45% 30%"></li>
+    <li class="on"><span class="no" aria-hidden="true">01</span><h3>Daily living skills</h3><p>Hands-on training in dressing, grooming, cooking and running the house, so the everyday stuff feels doable and safe.</p><img class="pic" src="media/sv-transfer.webp" width="760" height="826" alt="" loading="lazy" style="object-position:50% 40%"></li>
     <li><span class="no" aria-hidden="true">02</span><h3>Home safety evaluation</h3><p>A full look at your home for hazards, with clear recommendations on what to change and what to leave alone.</p><img class="pic" src="img/first-visit.webp" width="1266" height="841" alt="" loading="lazy" style="object-position:62% 30%"></li>
     <li><span class="no" aria-hidden="true">03</span><h3>Parkinson’s: PWR!Moves</h3><p>Research-based exercise for walking, balance, posture and strength, from a PWR!Moves certified therapist, in a plan built around you.</p><img class="pic pw" src="img/pwr-badge.png" alt="PWR!Moves certified therapist badge" loading="lazy"></li>
-    <li><span class="no" aria-hidden="true">04</span><h3>Chronic conditions</h3><p>Therapy for arthritis, stroke and neurological conditions, aimed at easing symptoms and keeping you moving.</p><img class="pic" src="img/strength.webp" width="1266" height="841" alt="" loading="lazy" style="object-position:38% 40%"></li>
-    <li><span class="no" aria-hidden="true">05</span><h3>Caregiver training</h3><p>If you’re the one helping, Nikki teaches you how to do it with confidence, without wearing yourself out.</p><div class="mk"><i></i></div></li>
+    <li><span class="no" aria-hidden="true">04</span><h3>Chronic conditions</h3><p>Therapy for arthritis, stroke and neurological conditions, aimed at easing symptoms and keeping you moving.</p><img class="pic" src="media/sv-stretch.webp" width="760" height="826" alt="" loading="lazy" style="object-position:50% 30%"></li>
+    <li><span class="no" aria-hidden="true">05</span><h3>Caregiver training</h3><p>If you’re the one helping, Nikki teaches you how to do it with confidence, without wearing yourself out.</p><img class="pic" src="media/sv-hands.webp" width="760" height="826" alt="" loading="lazy" style="object-position:50% 55%"></li>
   </ol>
-  <div class="sv-fig" aria-hidden="true"><img class="on" src="img/hand-therapy.webp" alt="" loading="lazy" style="object-position:45% 30%"><img src="img/first-visit.webp" alt="" loading="lazy" style="object-position:62% 30%"><img class="pw" src="img/pwr-badge.png" alt="" loading="lazy"><img src="img/strength.webp" alt="" loading="lazy" style="object-position:38% 40%"><div class="mk"><i></i></div></div>
+  <div class="sv-fig" aria-hidden="true"><video class="on" data-src="media/sv-transfer.mp4" poster="media/sv-transfer.webp" muted loop playsinline preload="none" style="object-position:50% 50%"></video><img src="img/first-visit.webp" alt="" loading="lazy" style="object-position:62% 30%"><img class="pw" src="img/pwr-badge.png" alt="" loading="lazy"><video data-src="media/sv-stretch.mp4" poster="media/sv-stretch.webp" muted loop playsinline preload="none" style="object-position:50% 50%"></video><video data-src="media/sv-hands.mp4" poster="media/sv-hands.webp" muted loop playsinline preload="none" style="object-position:50% 50%"></video></div>
   </div>
 </div></section>
 
@@ -193,6 +208,33 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 @media(max-width:860px){.care{grid-template-columns:minmax(0,1fr)}.care img{order:0;min-height:0;aspect-ratio:1.2}.care .in{padding:48px 20px 64px}}
 </style>
 <section class="care"><img src="img/caregiver.webp" width="1266" height="841" alt="An older woman in a cream cardigan laughing with a younger woman who has an arm around her" loading="lazy"><div class="in"><h2>Looking out for Mom or Dad?</h2><p>You can set up the first visit for a parent or spouse, be there when Nikki comes, and learn how to help between visits.</p><a class="btn" href="#book">Book for a parent</a></div></section>
+
+<style>
+.fit{background:#eaf6f8}
+.fit .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,5vw,96px);align-items:start}
+.fit h2{font-size:clamp(46px,5.8vw,88px)}.fit .sub{font-size:20px;margin-top:18px;max-width:30em}
+.fit fieldset{margin-top:clamp(26px,3vw,38px)}.fit legend{font:800 clamp(23px,1.9vw,28px)/1.2 Gabarito,sans-serif;margin-bottom:14px}
+.fit form{background:none;padding:0;border-radius:0;margin-top:clamp(8px,1vw,16px)}
+.fit .ch span{background:#fff;min-height:54px;font-size:18px}
+.res{position:sticky;top:112px;background:var(--navy);color:#fff;border-radius:20px;padding:clamp(28px,3.2vw,52px);min-height:420px}
+.res .k{font-weight:700;color:var(--sun);font-size:17px}
+.res h3{font-size:clamp(32px,3vw,46px);margin-top:10px}.res ul{display:grid;gap:16px;margin-top:26px}
+.res li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:14px;font-size:19px;animation:pop .6s var(--out) both}.res li::before{content:"";width:18px;height:18px;margin-top:6px;background:var(--sun);clip-path:var(--house)}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+.res .btn{margin-top:32px;width:100%}.res .btn:hover{background:#fff;color:var(--navy)}.res .em{color:#cdd3e4;margin-top:14px;font-size:19px}
+.res .ghost{display:grid;gap:14px;margin-top:28px}.res .ghost i{height:18px;border-radius:9px;background:#ffffff14}.res .ghost i:nth-child(2){width:80%}.res .ghost i:nth-child(3){width:62%}
+@media(max-width:900px){.fit .in{grid-template-columns:minmax(0,1fr)}.res{position:static;min-height:0}}
+</style>
+<section class="fit band" id="fit"><div class="in">
+  <div><h2>Is in-home OT right for you?</h2><p class="sub">Four quick questions. Your answers stay on this page and fill in the booking form for you.</p>
+    <form id="fitf" novalidate>
+      <fieldset><legend>Who is it for?</legend><div class="ch"><label><input type="radio" name="fw" value="Me"><span>Me</span></label><label><input type="radio" name="fw" value="A parent or spouse"><span>A parent or spouse</span></label><label><input type="radio" name="fw" value="My child"><span>My child</span></label></div></fieldset>
+      <fieldset><legend>What’s gotten harder? Pick any.</legend><div class="ch"><label><input type="checkbox" name="fn" value="Bathing and dressing"><span>Bathing and dressing</span></label><label><input type="checkbox" name="fn" value="Stairs and balance"><span>Stairs and balance</span></label><label><input type="checkbox" name="fn" value="Kitchen and meals"><span>Kitchen and meals</span></label><label><input type="checkbox" name="fn" value="Parkinson’s"><span>Parkinson’s</span></label><label><input type="checkbox" name="fn" value="After a stroke"><span>After a stroke</span></label><label><input type="checkbox" name="fn" value="Arthritis"><span>Arthritis</span></label></div></fieldset>
+      <fieldset><legend>Still driving or getting out of the house?</legend><div class="ch"><label><input type="radio" name="fd" value="Yes"><span>Yes</span></label><label><input type="radio" name="fd" value="Not really"><span>Not really</span></label></div></fieldset>
+      <fieldset><legend>Insurance</legend><div class="ch"><label><input type="radio" name="fi" value="Medicare"><span>Medicare</span></label><label><input type="radio" name="fi" value="Medicare Advantage"><span>Medicare Advantage</span></label><label><input type="radio" name="fi" value="Something else"><span>Something else</span></label><label><input type="radio" name="fi" value="Not sure"><span>Not sure</span></label></div></fieldset>
+    </form></div>
+  <div class="res" id="fitr" aria-live="polite"></div>
+</div></section>
 
 <style>
 .how{background:var(--teal);color:#fff}
@@ -245,17 +287,29 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 </ul></div></section>
 
 <style>
-.area ul{display:grid;margin-top:clamp(36px,4vw,60px);border-top:4px solid var(--navy)}
-.area li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px 48px;align-items:center;padding-block:clamp(24px,3vw,40px);border-bottom:2px solid var(--line)}
-.area li{position:relative;transition:padding .5s var(--out)}.area li::before{content:"";position:absolute;inset:0 -2vw;background:#eaf6f8;transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s var(--out);z-index:-1}.area li:hover::before{transform:none}.area ul{position:relative;z-index:0}
-.area h3{font-size:clamp(54px,8.4vw,132px);color:var(--teal);line-height:.86}.area li p{font-size:20px}
-.area .nt{margin-top:28px;font-size:20px}@media(max-width:760px){.area li{grid-template-columns:minmax(0,1fr)}}
+.area .in{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,6vw,110px);align-items:start}
+.area .l{position:sticky;top:112px}.area .k{font-size:20px;margin-top:18px;max-width:26em}
+.map{display:block;width:100%;max-width:560px;margin-top:clamp(24px,3vw,40px);overflow:visible}
+.map .bgc path{fill:#e3e8ec;stroke:#fff;stroke-width:2}
+.map .co path{fill:var(--teal);stroke:#fff;stroke-width:2.5;transition:fill .45s}
+.map .co.on path{fill:var(--sun)}
+.map .lb{font:800 21px Gabarito,sans-serif;fill:#fff;text-anchor:middle;pointer-events:none;transition:fill .45s}.map .lb.on{fill:var(--navy)}
+.map .pin circle{fill:var(--navy)}.map .pin path{fill:var(--sun)}.map .pl{font:800 17px Gabarito,sans-serif;fill:var(--navy);paint-order:stroke;stroke:#fff;stroke-width:5px}
+.area ul{display:grid;border-top:4px solid var(--navy);position:relative;z-index:0}
+.area li{position:relative;padding-block:clamp(24px,3vw,40px);border-bottom:2px solid var(--line)}
+.area li::before{content:"";position:absolute;inset:0 -2vw;background:#fff4d1;transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s var(--out);z-index:-1}.area li.on::before{transform:none}
+.area h3{font-size:clamp(52px,6.4vw,108px);color:var(--teal);line-height:.86}.area li p{font-size:20px;margin-top:14px}
+.area .nt{margin-top:28px;font-size:20px}
+@media(max-width:860px){.area .in{grid-template-columns:minmax(0,1fr)}.area .l{position:static}.map{max-width:440px}}
 </style>
-<section class="area band" id="area"><div class="in"><h2>Where we go</h2><ul>
-  <li><h3>Sussex</h3><p>Franklin, Newton, Sparta, Vernon, Hamburg, Hardyston, Wantage, Andover, Byram, Hopatcong and nearby</p></li>
-  <li><h3>Morris</h3><p>Morristown, Denville, Rockaway, Dover, Randolph, Parsippany, Jefferson, Roxbury, Kinnelon, Montville and nearby</p></li>
-  <li><h3>Passaic</h3><p>West Milford, Ringwood, Wanaque, Bloomingdale, Pompton Lakes, Wayne, Totowa, Little Falls, Clifton and nearby</p></li>
-</ul><p class="nt">Not sure if you’re in range? Call or text <a href="tel:+19735872581">(973) 587-2581</a>.</p></div></section>
+<section class="area band" id="area"><div class="in">
+  <div class="l"><h2>Where we go</h2><p class="k">Home base is Franklin, in Sussex County. Nikki drives to you across three counties.</p><svg class="map" viewBox="0 0 600 560" role="img" aria-label="Map of northern New Jersey. Sussex, Morris and Passaic Counties are highlighted. Home base is Franklin, in Sussex County."><g class="bgc"><path d="M453.7,135.5L507.1,165.8L509.1,167.0L532.6,180.8L591.8,215.8L596.0,218.2L600.0,218.3L589.0,266.5L588.2,269.0L584.7,279.8L581.9,288.1L579.8,292.5L575.1,302.4L557.5,338.8L543.6,323.5L530.8,333.1L483.9,346.0L488.0,338.6L487.4,335.9L488.9,326.8L491.9,325.7L483.6,252.0L484.4,247.8L486.8,237.0L473.5,226.4L473.1,230.5L427.5,203.2L453.7,135.5Z"/><path d="M476.0,365.2L475.4,371.0L477.3,376.6L497.9,375.9L497.8,392.1L499.8,396.5L495.1,403.7L488.8,413.9L459.1,406.5L449.5,394.0L420.5,384.9L413.5,390.2L411.6,390.1L410.0,389.6L408.7,388.9L407.7,387.5L406.7,386.8L404.2,386.8L402.3,388.0L394.5,383.1L388.9,377.5L381.1,374.6L398.3,274.0L427.4,279.1L432.4,287.0L438.4,288.8L491.9,325.7L488.9,326.8L487.4,335.9L488.0,338.6L483.9,346.0L483.5,350.0L480.1,355.5L479.2,358.3L476.6,362.4L476.0,365.2Z"/><path d="M557.5,338.8L554.6,344.6L551.0,352.0L547.2,359.8L545.1,364.1L540.2,392.7L533.8,391.9L528.0,400.9L519.4,407.8L513.5,414.3L510.2,422.7L511.4,426.5L508.3,428.9L485.8,433.6L477.5,432.3L478.0,431.2L481.3,425.8L488.8,413.9L495.1,403.7L499.8,396.5L497.8,392.1L497.9,375.9L477.3,376.6L475.4,371.0L476.0,365.2L476.6,362.4L479.2,358.3L480.1,355.5L483.5,350.0L483.7,347.1L530.8,333.1L543.6,323.5L557.5,338.8Z"/><path d="M219.6,386.6L224.8,468.7L193.0,527.0L208.8,565.5L159.2,612.5L121.8,616.2L82.1,578.1L77.1,576.4L66.4,569.2L65.2,566.3L61.1,546.8L63.2,507.8L63.6,503.7L62.6,497.5L62.0,494.0L47.5,478.5L39.7,475.2L31.4,473.8L25.9,475.3L6.3,465.5L6.0,464.2L107.9,391.8L143.9,345.2L219.6,386.6Z"/><path d="M193.0,527.0L224.8,468.7L219.6,386.6L296.9,363.2L300.0,373.5L309.2,381.3L310.1,391.8L316.2,400.0L306.7,418.2L311.6,428.9L317.6,428.5L320.7,422.9L329.7,420.6L329.6,419.0L336.2,417.8L340.2,414.5L364.4,432.2L360.4,442.0L350.8,453.0L339.2,459.4L315.2,492.3L315.7,493.7L316.6,495.0L320.9,498.9L322.7,500.2L324.5,501.8L326.8,505.6L340.8,525.0L327.2,535.1L325.5,537.3L267.6,595.7L268.6,593.6L266.2,589.6L220.7,595.2L208.8,565.5L193.0,527.0Z"/><path d="M102.3,169.2L107.9,163.4L108.6,160.0L190.0,258.2L199.7,270.0L143.9,345.2L107.9,391.8L6.0,464.2L3.3,453.8L1.5,447.9L0.0,403.5L3.4,367.1L14.8,351.3L18.4,350.9L25.0,353.1L31.8,353.7L43.7,343.2L69.0,301.5L70.0,298.0L69.3,294.1L39.5,245.1L38.5,239.8L38.2,235.8L33.2,235.2L31.3,232.5L33.6,222.0L43.4,214.1L51.5,209.1L61.7,204.9L69.7,200.1L76.5,195.6L81.5,190.7L102.3,169.2Z"/><path d="M326.8,505.6L324.5,501.8L322.7,500.2L320.9,498.9L316.6,495.0L315.7,493.7L315.2,492.3L339.2,459.4L342.2,461.7L351.1,460.7L356.9,459.9L360.8,459.6L368.3,458.6L370.7,458.4L380.7,457.6L412.5,453.6L418.0,463.9L433.2,457.6L435.2,458.4L437.9,458.9L445.3,459.7L452.9,456.5L456.7,462.3L455.7,473.3L453.1,482.9L451.5,484.9L445.4,483.7L437.6,489.5L436.3,494.0L438.7,506.9L428.6,520.1L427.8,522.6L426.5,526.6L428.9,536.7L431.5,541.0L443.0,545.2L448.4,547.9L386.2,629.6L378.0,638.3L376.9,639.8L370.9,647.8L371.2,653.2L364.5,656.7L340.4,670.3L329.6,669.1L289.2,640.1L267.6,595.7L325.0,537.9L327.2,535.1L340.8,525.0L326.8,505.6Z"/><path d="M456.7,462.3L452.9,456.5L445.3,459.7L437.9,458.9L435.2,458.4L433.2,457.6L418.0,463.9L412.5,453.6L380.7,457.6L370.7,458.4L368.3,458.6L360.8,459.6L356.9,459.9L351.1,460.7L342.2,461.7L339.2,459.4L350.8,453.0L360.4,442.0L364.4,432.2L340.2,414.5L381.1,374.6L388.9,377.5L394.5,383.1L402.3,388.0L404.2,386.8L406.7,386.8L407.7,387.5L408.7,388.9L410.0,389.6L411.6,390.1L413.1,390.3L420.5,384.9L449.5,394.0L459.1,406.5L488.8,413.9L481.3,425.8L478.0,431.2L477.5,432.3L468.5,430.8L466.2,431.1L464.8,432.4L458.8,440.2L456.7,462.3Z"/></g><g class="co" data-c="Sussex"><path d="M107.4,158.4L105.2,153.6L128.6,132.9L147.4,107.0L154.2,90.1L155.5,80.3L154.2,77.9L156.8,70.2L167.4,48.6L171.2,42.6L186.9,23.3L202.5,12.7L233.1,0.0L341.8,66.2L371.8,85.9L384.0,93.3L321.1,164.5L320.2,165.2L305.9,181.1L252.3,264.1L199.7,270.0L190.0,258.2L108.8,159.6L107.4,158.4Z"/></g><g class="co" data-c="Morris"><path d="M199.7,270.0L252.3,264.1L305.9,181.1L320.2,165.2L321.1,164.5L398.2,214.3L407.1,215.4L409.5,217.5L413.9,214.9L427.4,279.1L398.3,274.0L381.1,374.6L340.2,414.5L336.2,417.8L329.6,419.0L329.7,420.6L320.7,422.9L317.6,428.5L311.6,428.9L306.7,418.2L316.2,400.0L310.1,391.8L309.2,381.3L300.0,373.5L296.9,363.2L219.6,386.6L143.9,345.2L199.7,270.0Z"/></g><g class="co" data-c="Passaic"><path d="M444.0,130.0L453.7,135.5L427.5,203.2L473.1,230.5L473.5,226.4L486.8,237.0L484.4,247.8L483.6,251.5L491.9,325.7L438.4,288.8L432.4,287.0L427.4,279.1L413.9,214.9L409.5,217.5L407.1,215.4L398.2,214.3L321.1,164.5L383.8,93.6L444.0,130.0Z"/></g><text class="lb" data-c="Sussex" x="196" y="112">Sussex</text><text class="lb" data-c="Morris" x="306" y="322">Morris</text><text class="lb" data-c="Passaic" x="392" y="152">Passaic</text><g class="pin" transform="translate(285.5 142.8)"><circle r="15"/><path d="M0-8 8-2.5V8H-8V-2.5Z"/></g><text class="pl" x="263.5" y="148.8" text-anchor="end">Franklin</text></svg></div>
+  <div><ul>
+    <li data-c="Sussex"><h3>Sussex</h3><p>Franklin, Newton, Sparta, Vernon, Hamburg, Hardyston, Wantage, Andover, Byram, Hopatcong and nearby</p></li>
+    <li data-c="Morris"><h3>Morris</h3><p>Morristown, Denville, Rockaway, Dover, Randolph, Parsippany, Jefferson, Roxbury, Kinnelon, Montville and nearby</p></li>
+    <li data-c="Passaic"><h3>Passaic</h3><p>West Milford, Ringwood, Wanaque, Bloomingdale, Pompton Lakes, Wayne, Totowa, Little Falls, Clifton and nearby</p></li>
+  </ul><p class="nt">Not sure if you’re in range? Call or text <a href="tel:+19735872581">(973) 587-2581</a>.</p></div>
+</div></section>
 
 <style>
 .faq{background:#eaf6f8}
@@ -330,13 +384,25 @@ if(!calm){
 }
 // services: the big photo follows the row you're reading (or pointing at)
 const svl=$$('#svl li'),svf=$$('.sv-fig>*');let svHover=-1;
-const svSet=n=>{svl.forEach((l,i)=>l.classList.toggle('on',i===n));svf.forEach((f,i)=>f.classList.toggle('on',i===n))};
+// video: never under reduced motion; load only when close; play only while in view
+const narrow=matchMedia('(max-width:700px)').matches,vload=v=>{if(!v.src&&!calm){v.src=(narrow&&v.dataset.srcM)||v.dataset.src}},vplay=v=>{if(calm)return;vload(v);v.play().catch(()=>{})};
+const svFig=$('.sv-fig');let svCur=-1,svNear=false;
+const svSet=n=>{svl.forEach((l,i)=>l.classList.toggle('on',i===n));svf.forEach((f,i)=>{f.classList.toggle('on',i===n);if(f.tagName==='VIDEO')(i===n&&svNear)?vplay(f):f.pause()});svCur=n};
+new IntersectionObserver(es=>es.forEach(e=>{svNear=e.isIntersecting&&getComputedStyle(svFig).display!=='none';const c=svCur;svCur=-1;svSet(c<0?0:c)}),{rootMargin:'40% 0px'}).observe(svFig);
+const film=$('#film'),fv=$('#film video');new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?vplay(fv):fv.pause()),{rootMargin:'30% 0px'}).observe(film);
+// county rows light up their county on the map
+const cos=$$('.area li'),cMap=$$('.map [data-c]');let coHover=-1;
+const coSet=n=>{const c=cos[n]?.dataset.c;cos.forEach((l,i)=>l.classList.toggle('on',i===n));cMap.forEach(g=>g.classList.toggle('on',g.dataset.c===c))};
+cos.forEach((l,i)=>{l.addEventListener('pointerenter',()=>{coHover=i;coSet(i)});l.addEventListener('pointerleave',()=>{coHover=-1;req()})});
+$$('.map .co').forEach(g=>{g.addEventListener('pointerenter',()=>{coHover=cos.findIndex(l=>l.dataset.c===g.dataset.c);coSet(coHover)});g.addEventListener('pointerleave',()=>{coHover=-1;req()})});
 svl.forEach((l,i)=>{l.addEventListener('pointerenter',()=>{svHover=i;svSet(i)});l.addEventListener('pointerleave',()=>{svHover=-1;req()})});
 const steps=$$('.how li'),secs=$$('main section[id]'),navs=$$('header nav a'),ph=$('.nik .ph'),wide=matchMedia('(min-width:1001px)');
 const paint=()=>{tick=0;const h=innerHeight,r=say.getBoundingClientRect(),p=(h*.86-r.top)/(r.height+h*.3);
  words.forEach((w,i)=>w.style.opacity=p>=(i+.3)/words.length?1:.24);
  let cur=rooms[0];rooms.forEach(a=>{if(a.getBoundingClientRect().top<h*.5)cur=a});quads.forEach(q=>q.classList.toggle('on',q.hash==='#'+cur.id));
- if(svHover<0){let n=0;svl.forEach((l,i)=>{if(l.getBoundingClientRect().top<h*.55)n=i});svSet(n)}
+ if(svHover<0){let n=0;svl.forEach((l,i)=>{if(l.getBoundingClientRect().top<h*.55)n=i});if(n!==svCur)svSet(n)}
+ if(coHover<0){let n=-1;cos.forEach((l,i)=>{const r3=l.getBoundingClientRect();if(r3.top<h*.62&&r3.bottom>h*.2)n=i});coSet(n)}
+ if(wide.matches&&!calm){const r4=film.getBoundingClientRect(),q=Math.min(1,Math.max(0,(h-r4.top)/(h*.85)));film.style.setProperty('--fs',(.9+.1*q).toFixed(4));film.style.setProperty('--fr',(26*(1-q)).toFixed(1))}
  steps.forEach((c,i)=>{const nx=steps[i+1];let k=1;if(wide.matches&&!calm&&nx){const a=c.getBoundingClientRect(),b=nx.getBoundingClientRect(),q=Math.min(1,Math.max(0,1-(b.top-a.top)/a.height));k=1-q*.05}c.style.setProperty('--k',k)});
  if(!calm){const r2=ph.getBoundingClientRect();ph.style.setProperty('--py',Math.max(-40,Math.min(40,(h/2-(r2.top+r2.height/2))*.08))+'px')}
  let cs='';secs.forEach(x=>{if(x.getBoundingClientRect().top<h*.4)cs=x.id});navs.forEach(a=>a.hash==='#'+cs?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
@@ -364,6 +430,26 @@ $('#f').addEventListener('input',e=>{const t=e.target,n=t.name;if(n==='need')S.n
 $('#f').addEventListener('submit',e=>{e.preventDefault();if(S.step>3)return;const m=bad();if(m){$('#f .err').textContent=m;return}S.step++;draw(1)});
 $('#f').addEventListener('click',e=>{if(e.target.id==='bk'){S.step--;draw(1)}if(e.target.id==='again'){S={...S0,need:[]};draw(1)}});
 const hot=window.claude?.hot,start=d=>{if(d&&typeof d.step==='number'){S={...S0,...d};if(S.day&&!nice(S.day))S.day=S.time=''}draw()};
+// "Is it right for you?": plain answers from Nikki's own FAQ, then prefill booking
+const fitf=$('#fitf'),fitr=$('#fitr'),FW={'Me':'Me','A parent or spouse':'A parent or spouse','My child':'My child'};
+const fitDraw=()=>{const v=n=>(fitf.querySelector(`[name=${n}]:checked`)||{}).value||'',w=v('fw'),d=v('fd'),i=v('fi'),n=[...fitf.querySelectorAll('[name=fn]:checked')].map(x=>x.value);
+ if(!w&&!n.length&&!d&&!i){fitr.innerHTML='<p class="k">Your answer</p><h3>Pick a few answers and this fills in.</h3><div class="ghost"><i></i><i></i><i></i></div>';return}
+ const L=[],they=w==='Me'?'you':w?'they':'you';
+ if(w==='A parent or spouse')L.push('You can book for them, be there at the first visit, and learn how to help between visits.');
+ if(w==='My child')L.push('Nikki works with people of all ages, children included.');
+ if(n.includes('Bathing and dressing'))L.push('She works on getting in and out of your own tub or shower, and dressing with tools that do the bending.');
+ if(n.includes('Stairs and balance'))L.push('Balance and strength practice happens on your own steps, with your own railing.');
+ if(n.includes('Kitchen and meals'))L.push('Cooking and cleaning up get practiced in your own kitchen, at a pace that works.');
+ if(n.includes('Parkinson’s'))L.push('Nikki is PWR!Moves certified, a research-based exercise program for Parkinson’s.');
+ if(n.includes('After a stroke')||n.includes('Arthritis'))L.push('She treats arthritis, stroke and neurological conditions, aiming to ease symptoms and keep '+they+' moving.');
+ if(d==='Yes')L.push('You don’t have to be homebound. Home Safe isn’t a home health agency, so '+they+' can keep driving and going out.');
+ if(d==='Not really')L.push('Every visit happens at home, so getting out isn’t a problem.');
+ if(i==='Medicare')L.push('With Medicare, you don’t need a referral to book the evaluation. A doctor’s referral is needed to continue after that.');
+ if(i==='Medicare Advantage')L.push('Medicare Advantage is accepted. Nikki helps you check eligibility and any out-of-pocket cost before you start.');
+ if(i==='Something else'||i==='Not sure')L.push('Nikki accepts Medicare and Medicare Advantage. If that’s not '+they+', or you’re not sure, call or text and she’ll talk it through.');
+ fitr.innerHTML=`<p class="k">Here’s how it would work</p><h3>${w==='Me'||!w?'For you':w==='My child'?'For your child':'For your parent or spouse'}</h3><ul>${L.map((x,j)=>`<li style="animation-delay:${j*60}ms">${esc(x)}</li>`).join('')}</ul><a class="btn" href="#book" id="fitgo">Book with these answers</a><p class="em">Or call or text <a href="tel:+19735872581">(973) 587-2581</a>.</p>`};
+fitf.addEventListener('change',fitDraw);fitDraw();
+fitr.addEventListener('click',e=>{if(e.target.id!=='fitgo')return;const v=n=>(fitf.querySelector(`[name=${n}]:checked`)||{}).value||'';S={...S0,need:[]};S.who=FW[v('fw')]||'';S.need=[...fitf.querySelectorAll('[name=fn]:checked')].map(x=>x.value);const ins=v('fi');S.ins=ins;draw()});
 hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
