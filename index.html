@@ -12,6 +12,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 30 11v19H2V11z' fill='%230f6373'/%3E%3Cpath d='M12 30V18h8v12z' fill='%23ffc72e'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/nikki-cutout.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["MedicalBusiness", "LocalBusiness"], "@id": "https://myhomesafetherapy.com/#business", "name": "Home Safe Therapy Solutions", "url": "https://myhomesafetherapy.com/", "description": "In-home occupational therapy in Sussex, Morris and Passaic Counties, New Jersey. No homebound requirement.", "telephone": "+1-973-587-2581", "faxNumber": "+1-973-352-6453", "email": "nikki@myhomesafetherapy.com", "address": {"@type": "PostalAddress", "addressLocality": "Franklin", "addressRegion": "NJ", "addressCountry": "US"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Sussex County, New Jersey"}, {"@type": "AdministrativeArea", "name": "Morris County, New Jersey"}, {"@type": "AdministrativeArea", "name": "Passaic County, New Jersey"}], "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}, "paymentAccepted": "Medicare, Medicare Advantage", "employee": {"@id": "https://myhomesafetherapy.com/#nikki"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Occupational therapy services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Daily living skills training"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Home safety evaluation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "PWR!Moves therapy for Parkinson’s disease"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Caregiver education and support"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Chronic condition management"}}]}}, {"@type": "Person", "@id": "https://myhomesafetherapy.com/#nikki", "name": "Nikki Flynn", "honorificSuffix": "MS, OTR/L", "jobTitle": "Occupational therapist", "worksFor": {"@id": "https://myhomesafetherapy.com/#business"}, "knowsAbout": ["Occupational therapy", "Home safety", "PWR!Moves", "Parkinson’s disease"]}, {"@type": "FAQPage", "@id": "https://myhomesafetherapy.com/#faq", "mainEntity": [{"@type": "Question", "name": "Do I need a doctor’s referral for in-home occupational therapy?", "acceptedAnswer": {"@type": "Answer", "text": "With Medicare, you don’t need a referral to contact Home Safe and have an evaluation. You do need one to continue care after the evaluation. If you’re not sure about your situation, call or text (973) 587-2581 and we’ll talk it through."}}, {"@type": "Question", "name": "Does Medicare cover it, and what insurance do you take?", "acceptedAnswer": {"@type": "Answer", "text": "Home Safe Therapy Solutions accepts Medicare and Medicare Advantage. Share your insurance information and we’ll help you check your eligibility and any out-of-pocket cost before you start."}}, {"@type": "Question", "name": "Do I have to be homebound?", "acceptedAnswer": {"@type": "Answer", "text": "No. Home Safe is not a home health agency and has no homebound requirement. You can still drive and go out and have therapy at home."}}, {"@type": "Question", "name": "What happens at the first visit?", "acceptedAnswer": {"@type": "Answer", "text": "Nikki does a full assessment at your home. She goes over your medical history, what’s been difficult, your routine and your goals, then writes a treatment plan for you."}}, {"@type": "Question", "name": "How do I know if I need occupational therapy?", "acceptedAnswer": {"@type": "Answer", "text": "Occupational therapy can help if you’re recovering from an injury, living with a long-term condition, or finding everyday things like bathing, dressing, cooking or stairs harder than they used to be. If you’re not sure, ask us."}}, {"@type": "Question", "name": "How many sessions will I need?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your condition, your overall health and your goals. Some people do well after a few sessions, and others need ongoing care. Nikki gives you a plan after the evaluation and adjusts it as you progress."}}, {"@type": "Question", "name": "How should I get ready for a visit?", "acceptedAnswer": {"@type": "Answer", "text": "Have a clear, safe space where you and Nikki can work together. She brings the equipment, and will tell you if your plan needs anything else."}}, {"@type": "Question", "name": "What areas do you serve?", "acceptedAnswer": {"@type": "Answer", "text": "Sussex, Morris and Passaic Counties in New Jersey."}}]}]}</script>
+<script>matchMedia("(prefers-reduced-motion:reduce)").matches||document.documentElement.classList.add("mo")</script>
 <style>
 @font-face{font-family:Gabarito;src:url(fonts/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
@@ -27,6 +28,13 @@ h2{font-size:clamp(44px,7vw,104px)} p{margin:0} ul,ol{margin:0;padding:0;list-st
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:14px 30px;border:0;border-radius:8px;background:var(--sun);color:var(--navy);font:700 19px/1.2 "Atkinson Hyperlegible Next",Verdana,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:var(--navy);color:#fff}.btn.navy{background:var(--navy);color:#fff}.btn.navy:hover{background:var(--teal)}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--navy)}
+/* calm scroll reveals: one group per screen, only when motion is welcome */
+.mo .rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--out),transform 1.1s var(--out);transition-delay:calc(var(--d,0)*110ms)}
+.mo .rv.seen{opacity:1;transform:none}
+.mo .mw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.mo .mw>span{display:inline-block;transform:translateY(108%);transition:transform 1s var(--out);transition-delay:calc(var(--d,0)*55ms)}
+.mo .seen .mw>span{transform:none}
+header nav a[aria-current]{border-color:var(--sun)}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:12px 18px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -144,23 +152,38 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 <style>
 .serv{background:var(--sun)}
 .serv h2{max-width:9em}
-.serv ol{margin-top:clamp(40px,5vw,72px);border-top:4px solid var(--navy)}
-.serv li{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr) 210px;gap:20px clamp(24px,4vw,64px);align-items:center;padding-block:clamp(26px,3vw,42px);border-bottom:2px solid #131c3a40}
-.serv h3{font-size:clamp(34px,4.2vw,62px)}.serv li p{font-size:19px}
-.serv .pic{width:210px;height:190px;clip-path:var(--house);object-fit:cover}.serv li .pwr{height:210px;width:auto;justify-self:center}
-.serv .mk{width:210px;height:190px;background:var(--teal);clip-path:var(--house);display:grid;place-items:center;padding-top:36px}.serv .mk i{width:112px;height:104px;background:#fff;-webkit-mask:var(--m-house) center/contain no-repeat;mask:var(--m-house) center/contain no-repeat}
-@media(max-width:900px){.serv li{grid-template-columns:minmax(0,1fr) 130px}.serv li>div:first-child{grid-column:1/-1}.serv li>*:nth-child(2){grid-column:1}.serv .pic,.serv .mk{width:130px;height:118px}.serv .mk{padding-top:22px}.serv .mk i{width:58px;height:60px}.serv li .pwr{height:auto;width:100%}}
-@media(max-width:520px){.serv li{grid-template-columns:minmax(0,1fr) 100px}.serv .pic,.serv .mk{width:100px;height:92px}.serv .mk{padding-top:18px}.serv .mk i{width:44px;height:46px}}
+.sv{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,110px);margin-top:clamp(40px,5vw,72px)}
+.serv ol{border-top:4px solid var(--navy)}
+.serv li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px 22px;padding-block:clamp(26px,3vw,40px);border-bottom:2px solid #131c3a40;cursor:default}
+.serv .no{display:grid;place-items:center;width:64px;height:60px;padding-top:12px;clip-path:var(--house);background:#131c3a1f;color:var(--navy);font:800 22px/1 Gabarito,sans-serif;transition:background .45s,color .45s;grid-row:span 2}
+.serv li.on .no{background:var(--navy);color:var(--sun)}
+.serv h3{font-size:clamp(34px,3.6vw,56px);transition:color .4s}.serv li.on h3{color:var(--teal-d)}
+.serv li p{font-size:19px;max-width:30em}
+.serv li .pic,.serv li .mk{display:none}
+.sv-fig{position:sticky;top:120px;align-self:start;aspect-ratio:.92;clip-path:var(--house);background:var(--navy)}
+.sv-fig>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .7s var(--out),transform 1.4s var(--out)}
+.sv-fig>.on{opacity:1;transform:none}
+.sv-fig .pw{object-fit:contain;padding:24% 20% 14%;background:#fff}
+.sv-fig .mk,.serv li .mk{background:var(--teal);place-items:center;padding-top:14%}.sv-fig .mk{display:grid}
+.sv-fig .mk i,.serv li .mk i{width:46%;aspect-ratio:654/609;background:#fff;-webkit-mask:var(--m-house) center/contain no-repeat;mask:var(--m-house) center/contain no-repeat}
+@media(max-width:900px){.sv{grid-template-columns:minmax(0,1fr)}.sv-fig{display:none}
+ .serv li{grid-template-columns:54px minmax(0,1fr);gap:8px 16px}.serv .no{width:50px;height:46px;font-size:18px;padding-top:9px;grid-row:auto}
+ .serv li p{grid-column:1/-1}
+ .serv li .pic,.serv li .mk{display:block;grid-column:1/-1;width:100%;height:clamp(190px,52vw,300px);object-fit:cover;margin-top:14px;border-radius:0 0 10px 10px;clip-path:polygon(50% 0,100% 16%,100% 100%,0 100%,0 16%)}
+ .serv li .mk{display:grid}.serv li .pic.pw{object-fit:contain;background:#fff;padding:32px 0 18px}}
 </style>
 <section class="serv band" id="services"><div class="in">
   <h2>What Nikki can help with</h2>
-  <ol>
-    <li><div><h3>Daily living skills</h3></div><p>Hands-on training in dressing, grooming, cooking and running the house, so the everyday stuff feels doable and safe.</p><img class="pic" src="img/hand-therapy.webp" width="1266" height="707" alt="" loading="lazy" style="object-position:45% 30%"></li>
-    <li><div><h3>Home safety evaluation</h3></div><p>A full look at your home for hazards, with clear recommendations on what to change and what to leave alone.</p><img class="pic" src="img/first-visit.webp" width="1266" height="841" alt="" loading="lazy" style="object-position:62% 30%"></li>
-    <li><div><h3>Parkinson’s: PWR!Moves</h3></div><p>Research-based exercise for walking, balance, posture and strength, from a PWR!Moves certified therapist, in a plan built around you.</p><img class="pwr" src="img/pwr-badge.png" alt="PWR!Moves certified therapist badge" loading="lazy"></li>
-    <li><div><h3>Chronic conditions</h3></div><p>Therapy for arthritis, stroke and neurological conditions, aimed at easing symptoms and keeping you moving.</p><img class="pic" src="img/strength.webp" width="1266" height="841" alt="" loading="lazy" style="object-position:38% 40%"></li>
-    <li><div><h3>Caregiver training</h3></div><p>If you’re the one helping, Nikki teaches you how to do it with confidence, without wearing yourself out.</p><div class="mk"><i></i></div></li>
+  <div class="sv">
+  <ol id="svl">
+    <li class="on"><span class="no" aria-hidden="true">01</span><h3>Daily living skills</h3><p>Hands-on training in dressing, grooming, cooking and running the house, so the everyday stuff feels doable and safe.</p><img class="pic" src="img/hand-therapy.webp" width="1266" height="707" alt="" loading="lazy" style="object-position:45% 30%"></li>
+    <li><span class="no" aria-hidden="true">02</span><h3>Home safety evaluation</h3><p>A full look at your home for hazards, with clear recommendations on what to change and what to leave alone.</p><img class="pic" src="img/first-visit.webp" width="1266" height="841" alt="" loading="lazy" style="object-position:62% 30%"></li>
+    <li><span class="no" aria-hidden="true">03</span><h3>Parkinson’s: PWR!Moves</h3><p>Research-based exercise for walking, balance, posture and strength, from a PWR!Moves certified therapist, in a plan built around you.</p><img class="pic pw" src="img/pwr-badge.png" alt="PWR!Moves certified therapist badge" loading="lazy"></li>
+    <li><span class="no" aria-hidden="true">04</span><h3>Chronic conditions</h3><p>Therapy for arthritis, stroke and neurological conditions, aimed at easing symptoms and keeping you moving.</p><img class="pic" src="img/strength.webp" width="1266" height="841" alt="" loading="lazy" style="object-position:38% 40%"></li>
+    <li><span class="no" aria-hidden="true">05</span><h3>Caregiver training</h3><p>If you’re the one helping, Nikki teaches you how to do it with confidence, without wearing yourself out.</p><div class="mk"><i></i></div></li>
   </ol>
+  <div class="sv-fig" aria-hidden="true"><img class="on" src="img/hand-therapy.webp" alt="" loading="lazy" style="object-position:45% 30%"><img src="img/first-visit.webp" alt="" loading="lazy" style="object-position:62% 30%"><img class="pw" src="img/pwr-badge.png" alt="" loading="lazy"><img src="img/strength.webp" alt="" loading="lazy" style="object-position:38% 40%"><div class="mk"><i></i></div></div>
+  </div>
 </div></section>
 
 <style>
@@ -176,18 +199,24 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 .how ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:clamp(44px,6vw,84px)}
 .how li b{display:grid;place-items:center;width:104px;height:104px;background:#fff;color:var(--teal);clip-path:var(--house);font:800 48px/1 Gabarito,sans-serif;padding-top:20px}
 .how h3{font-size:clamp(28px,2.5vw,38px);margin-top:24px}.how li p{margin-top:12px}
+@media(min-width:1001px){
+ .how ol{display:block;margin-top:clamp(48px,5vw,80px)}
+ .how li{position:sticky;top:calc(118px + var(--i)*30px);display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:0 clamp(32px,4vw,72px);align-items:center;min-height:330px;margin-bottom:34px;padding:clamp(40px,4vw,64px);border-radius:20px;background:#fff;color:var(--navy);box-shadow:0 -14px 44px #0b4b5859;transform-origin:50% 0;transform:scale(var(--k,1));transition:transform .2s linear}
+ .how li:nth-child(2){background:var(--sky)}.how li:nth-child(3){background:var(--sun)}.how li:nth-child(4){background:var(--navy);color:#fff;margin-bottom:0}
+ .how li b{width:170px;height:160px;font-size:76px;padding-top:34px;background:var(--teal);color:#fff}.how li:nth-child(4) b{background:var(--sun);color:var(--navy)}
+ .how h3{font-size:clamp(46px,4.4vw,72px);margin:0}.how li p{margin:0;font-size:21px;max-width:24em}}
 @media(max-width:1000px){.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.how ol{grid-template-columns:minmax(0,1fr);gap:30px}.how li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 18px}.how li b{width:76px;height:76px;font-size:34px;padding-top:14px;grid-row:span 2}.how h3{margin-top:6px}}
 </style>
 <section class="how band" id="how"><div class="in"><h2>Four steps to a safer home</h2><ol>
-  <li><b>1</b><h3>Book or call</h3><p>Pick a time online, or call or text. Tell us what’s gotten hard and what insurance you have.</p></li>
-  <li><b>2</b><h3>First visit</h3><p>Nikki goes over your health history, your home and your goals, and does a full assessment.</p></li>
-  <li><b>3</b><h3>Your plan</h3><p>You get a treatment plan written for you, with how often to meet and what to work on.</p></li>
-  <li><b>4</b><h3>Visits at home</h3><p>You practice in your own rooms. The plan changes as you get stronger.</p></li>
+  <li style="--i:0"><b>1</b><h3>Book or call</h3><p>Pick a time online, or call or text. Tell us what’s gotten hard and what insurance you have.</p></li>
+  <li style="--i:1"><b>2</b><h3>First visit</h3><p>Nikki goes over your health history, your home and your goals, and does a full assessment.</p></li>
+  <li style="--i:2"><b>3</b><h3>Your plan</h3><p>You get a treatment plan written for you, with how often to meet and what to work on.</p></li>
+  <li style="--i:3"><b>4</b><h3>Visits at home</h3><p>You practice in your own rooms. The plan changes as you get stronger.</p></li>
 </ol></div></section>
 
 <style>
 .nik .in{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:clamp(48px,7vw,120px);align-items:center}
-.nik .ph{position:relative;max-width:520px;width:100%;margin-inline:auto;aspect-ratio:.72}.nik .ph::before{content:"";position:absolute;inset:0;transform:translate(22px,22px);background:var(--sun);clip-path:polygon(50% 0,100% 18%,100% 100%,0 100%,0 18%)}
+.nik .ph{position:relative;max-width:520px;width:100%;margin-inline:auto;aspect-ratio:.72}.nik .ph::before{content:"";position:absolute;inset:0;transform:translate(22px,calc(22px + var(--py,0px)));background:var(--sun);clip-path:polygon(50% 0,100% 18%,100% 100%,0 100%,0 18%)}
 .nik .ph img{position:relative;width:100%;height:100%;object-fit:cover;object-position:30% 0;clip-path:polygon(50% 0,100% 18%,100% 100%,0 100%,0 18%)}
 .nik h2{font-size:clamp(52px,7.4vw,116px)}.nik .cr{font-weight:700;font-size:21px;margin-top:20px;color:var(--teal)}.nik .tx{display:grid;gap:18px;margin-top:22px;font-size:20px;max-width:36em}
 .nik dl{display:grid;gap:0;margin:34px 0 0;border-top:3px solid var(--navy)}.nik dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:15px 0;border-bottom:2px solid var(--line)}.nik dt{font-weight:700}.nik dd{margin:0;color:var(--mute)}
@@ -204,6 +233,8 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 .rev{background:var(--navy);color:#fff}
 .rev ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px);margin-top:clamp(40px,5vw,72px)}
 .rev li{background:var(--teal);padding:clamp(26px,2.6vw,42px);display:flex;flex-direction:column;gap:34px;justify-content:space-between}.rev li:nth-child(2){background:var(--sun);color:var(--navy)}.rev li:nth-child(3){background:#fff;color:var(--navy)}
+.rev li{position:relative;overflow:hidden}.rev li::before{content:"\201C";position:absolute;right:16px;bottom:-96px;font:800 220px/1 Gabarito,sans-serif;opacity:.16;pointer-events:none}
+@media(min-width:901px){.rev ul{align-items:start}.rev li:nth-child(2){margin-top:64px}.rev li:nth-child(3){margin-top:128px}.rev li{min-height:340px}}
 .rev blockquote{margin:0;font:700 clamp(29px,2.7vw,42px)/1.08 Gabarito,sans-serif;letter-spacing:-.015em}
 @media(max-width:900px){.rev ul{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -216,6 +247,7 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 <style>
 .area ul{display:grid;margin-top:clamp(36px,4vw,60px);border-top:4px solid var(--navy)}
 .area li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px 48px;align-items:center;padding-block:clamp(24px,3vw,40px);border-bottom:2px solid var(--line)}
+.area li{position:relative;transition:padding .5s var(--out)}.area li::before{content:"";position:absolute;inset:0 -2vw;background:#eaf6f8;transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s var(--out);z-index:-1}.area li:hover::before{transform:none}.area ul{position:relative;z-index:0}
 .area h3{font-size:clamp(54px,8.4vw,132px);color:var(--teal);line-height:.86}.area li p{font-size:20px}
 .area .nt{margin-top:28px;font-size:20px}@media(max-width:760px){.area li{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -289,9 +321,25 @@ const u=$('#tk').firstElementChild.cloneNode(true);u.setAttribute('aria-hidden',
 // statement lights up word by word
 const say=$('#say');if(!calm){const t=say.textContent;say.textContent='';t.split(' ').forEach(w=>{const s=document.createElement('span');s.textContent=w;say.append(s,' ')})}
 const words=[...say.children],rooms=$$('.room'),quads=$$('#plan a');let tick=0;
+// headings rise word by word; groups fade up once, then stay
+if(!calm){
+ $$('main h2,footer .w').forEach(h=>{const t=h.textContent.trim().split(/\s+/);h.setAttribute('aria-label',h.textContent.trim());h.textContent='';t.forEach((w,i)=>{const o=document.createElement('span'),n=document.createElement('span');o.className='mw';o.setAttribute('aria-hidden','true');n.textContent=w;n.style.setProperty('--d',i);o.append(n);h.append(o,' ')})});
+ ['.say li','.room','.serv li','.care .in>*','.nik .ph','.nik .tx,.nik dl','.rev li','.area li'].forEach(q=>$$(q).forEach((e,i)=>{e.classList.add('rv');e.style.setProperty('--d',e.parentElement===($$(q)[0]||{}).parentElement?i%5:0)}));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+ $$('.rv,main h2,footer .w').forEach(e=>io.observe(e));
+}
+// services: the big photo follows the row you're reading (or pointing at)
+const svl=$$('#svl li'),svf=$$('.sv-fig>*');let svHover=-1;
+const svSet=n=>{svl.forEach((l,i)=>l.classList.toggle('on',i===n));svf.forEach((f,i)=>f.classList.toggle('on',i===n))};
+svl.forEach((l,i)=>{l.addEventListener('pointerenter',()=>{svHover=i;svSet(i)});l.addEventListener('pointerleave',()=>{svHover=-1;req()})});
+const steps=$$('.how li'),secs=$$('main section[id]'),navs=$$('header nav a'),ph=$('.nik .ph'),wide=matchMedia('(min-width:1001px)');
 const paint=()=>{tick=0;const h=innerHeight,r=say.getBoundingClientRect(),p=(h*.86-r.top)/(r.height+h*.3);
  words.forEach((w,i)=>w.style.opacity=p>=(i+.3)/words.length?1:.24);
  let cur=rooms[0];rooms.forEach(a=>{if(a.getBoundingClientRect().top<h*.5)cur=a});quads.forEach(q=>q.classList.toggle('on',q.hash==='#'+cur.id));
+ if(svHover<0){let n=0;svl.forEach((l,i)=>{if(l.getBoundingClientRect().top<h*.55)n=i});svSet(n)}
+ steps.forEach((c,i)=>{const nx=steps[i+1];let k=1;if(wide.matches&&!calm&&nx){const a=c.getBoundingClientRect(),b=nx.getBoundingClientRect(),q=Math.min(1,Math.max(0,1-(b.top-a.top)/a.height));k=1-q*.05}c.style.setProperty('--k',k)});
+ if(!calm){const r2=ph.getBoundingClientRect();ph.style.setProperty('--py',Math.max(-40,Math.min(40,(h/2-(r2.top+r2.height/2))*.08))+'px')}
+ let cs='';secs.forEach(x=>{if(x.getBoundingClientRect().top<h*.4)cs=x.id});navs.forEach(a=>a.hash==='#'+cs?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
  $('header').classList.toggle('on',scrollY>40);$('#mob').classList.toggle('on',scrollY>h*.9&&$('#book').getBoundingClientRect().top>h*.8)};
 const req=()=>{tick||=requestAnimationFrame(paint)};addEventListener('scroll',req,{passive:true});addEventListener('resize',req);paint();
 
