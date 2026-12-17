@@ -4,37 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home Safe Therapy Solutions</title>
-<meta name="claude:search" content="Concept website for an in-home occupational therapy practice in northern New Jersey. Visitors read what the therapist helps with room by room, check the service area and questions, and try a four-step visit booking preview. Bold teal, yellow and navy layout with a large photo of the therapist holding adaptive tools.">
+<meta name="claude:search" content="Concept website for an in-home occupational therapy practice in northern New Jersey. A scroll-driven film walks through a home room by room, followed by calm editorial sections: services, an Is-it-right-for-you check, the therapist's story, a county map, questions and a booking preview. Warm cream, deep teal and serif type.">
 <meta name="description" content="In-home occupational therapy with Nikki Flynn, MS, OTR/L, for older adults, people with Parkinson’s, stroke or arthritis, and their caregivers in Sussex, Morris and Passaic Counties, NJ. Medicare and Medicare Advantage accepted.">
 <!-- Draft: hidden from search engines until launch -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0f6373">
+<meta name="theme-color" content="#143436">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 30 11v19H2V11z' fill='%230f6373'/%3E%3Cpath d='M12 30V18h8v12z' fill='%23ffc72e'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="img/nikki-cutout.webp">
+<link rel="preload" as="image" href="media/walk.webp">
+<link rel="preload" as="font" type="font/woff2" href="fonts/instrument-serif-latin-normal.woff2" crossorigin>
 /*LD*/
 <script>matchMedia("(prefers-reduced-motion:reduce)").matches||document.documentElement.classList.add("mo")</script>
 <style>
-@font-face{font-family:Gabarito;src:url(fonts/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
-/* Teal from her logo, navy from her shirt, yellow from her reacher */
-:root{color-scheme:light;--teal:#0f6373;--teal-d:#0b4b58;--sky:#8fd0dc;--navy:#131c3a;--sun:#ffc72e;--paper:#fff;--mute:#4b5670;--line:#131c3a26;--house:polygon(50% 0,100% 24%,100% 100%,0 100%,0 24%);--out:cubic-bezier(.16,1,.3,1);/*MASKS*/}
+/* Warm paper, deep teal from her logo, her yellow kept for small moments */
+:root{color-scheme:light;--cream:#f4efe6;--sand:#e8dfcf;--paper:#fbf8f2;--ink:#1d2a2c;--teal:#0f6373;--deep:#143436;--sun:#ffc72e;--mute:#55625f;--line:#1d2a2c24;--serif:"Instrument Serif",Georgia,serif;--out:cubic-bezier(.16,1,.3,1);/*MASKS*/}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:88px;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--navy);font:400 18px/1.6 "Atkinson Hyperlegible Next",Verdana,sans-serif;overflow-x:clip}
-h1,h2,h3,.disp{font-family:Gabarito,"Trebuchet MS",sans-serif;font-weight:800;line-height:.94;letter-spacing:-.025em;margin:0;text-wrap:balance}
-h2{font-size:clamp(44px,7vw,104px)} p{margin:0} ul,ol{margin:0;padding:0;list-style:none} img{max-width:100%;height:auto;display:block} a{color:inherit}
-.in{width:100%;max-width:1400px;margin-inline:auto;padding-inline:max(20px,4vw)}
-.band{padding-block:clamp(72px,10vw,150px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:14px 30px;border:0;border-radius:8px;background:var(--sun);color:var(--navy);font:700 19px/1.2 "Atkinson Hyperlegible Next",Verdana,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
-.btn:hover{background:var(--navy);color:#fff}.btn.navy{background:var(--navy);color:#fff}.btn.navy:hover{background:var(--teal)}
-:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--navy)}
+html{scroll-padding-top:96px;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 18px/1.62 "Atkinson Hyperlegible Next",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3,.disp{font-family:var(--serif);font-weight:400;line-height:.98;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(48px,6.6vw,104px)} h2 em,h1 em,.disp em{font-style:italic;color:var(--teal)}
+p{margin:0} ul,ol{margin:0;padding:0;list-style:none} img{max-width:100%;height:auto;display:block} a{color:inherit}
+.in{width:100%;max-width:1400px;margin-inline:auto;padding-inline:max(20px,4.4vw)}
+.band{padding-block:clamp(84px,11vw,168px)}
+.k{font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:14px 30px;border:0;border-radius:99px;background:var(--teal);color:#fff;font:700 18px/1.2 "Atkinson Hyperlegible Next",Verdana,sans-serif;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s var(--out)}
+.btn:hover{background:var(--deep)}.btn.sun{background:var(--sun);color:var(--ink)}.btn.sun:hover{background:#fff}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.btn.line:hover{background:#ffffff1a}
+.ul{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px;font-weight:700}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.house{-webkit-mask:var(--m-house) center/contain no-repeat;mask:var(--m-house) center/contain no-repeat}
 /* calm scroll reveals: one group per screen, only when motion is welcome */
-.mo .rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--out),transform 1.1s var(--out);transition-delay:calc(var(--d,0)*110ms)}
+.mo .rv{opacity:0;transform:translateY(30px);transition:opacity 1s var(--out),transform 1.2s var(--out);transition-delay:calc(var(--d,0)*110ms)}
 .mo .rv.seen{opacity:1;transform:none}
-.mo .mw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
-.mo .mw>span{display:inline-block;transform:translateY(108%);transition:transform 1s var(--out);transition-delay:calc(var(--d,0)*55ms)}
+.mo .mw{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.mo .mw>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s var(--out);transition-delay:calc(var(--d,0)*60ms)}
 .mo .seen .mw>span{transform:none}
-header nav a[aria-current]{border-color:var(--sun)}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:12px 18px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -43,81 +49,87 @@ header nav a[aria-current]{border-color:var(--sun)}
 <a class="skip" href="#main">Skip to content</a>
 
 <style>
-.draft{background:var(--navy);color:#fff;font-size:14px;line-height:1.35;text-align:center;padding:9px 16px}
-header{position:sticky;top:0;z-index:40;background:var(--teal);color:#fff;transition:box-shadow .3s}
-header.on{box-shadow:0 1px 0 #fff3}
-header .in{display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);height:80px}
+header{position:fixed;top:0;left:0;right:0;z-index:40;color:#fff;transition:background .45s,color .45s,box-shadow .45s}
+header.solid{background:#f4efe6f2;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+@supports (backdrop-filter:blur(1px)){header.solid{background:#f4efe6d9;backdrop-filter:blur(14px) saturate(1.2)}}
+.draft{font-size:13px;line-height:1.3;text-align:center;padding:7px 16px;background:#0000004d;color:#fff}
+header.solid .draft{background:var(--deep)}
+header .in{display:flex;align-items:center;gap:clamp(18px,2.6vw,40px);height:76px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.logo i{width:52px;aspect-ratio:654/609;background:#fff;-webkit-mask:var(--m-house) center/contain no-repeat;mask:var(--m-house) center/contain no-repeat}
-.logo b{font:800 23px/1 Gabarito,sans-serif;letter-spacing:-.01em;display:block;white-space:nowrap}.logo span span{font-size:14px;line-height:1.2;display:block;margin-top:3px;white-space:nowrap}
-header nav{display:flex;gap:clamp(14px,2vw,30px)}header nav a{text-decoration:none;font-weight:600;font-size:17px;padding:10px 0;border-bottom:3px solid transparent;white-space:nowrap}header nav a:hover{border-color:var(--sun)}
-header .tel{font-weight:700;text-decoration:none;white-space:nowrap}
-header .btn{min-height:48px;padding:10px 20px;font-size:17px;white-space:nowrap}header .btn:hover{background:#fff;color:var(--navy)}
+.logo i{width:40px;aspect-ratio:654/609;background:currentColor}
+.logo b{font:400 30px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+header nav{display:flex;gap:clamp(16px,2.2vw,34px)}header nav a{text-decoration:none;font-size:16px;padding:8px 0;border-bottom:1.5px solid transparent;white-space:nowrap}header nav a:hover,header nav a[aria-current]{border-color:currentColor}
+header .tel{font-weight:700;text-decoration:none;white-space:nowrap;font-size:16px}
+header .btn{min-height:46px;padding:10px 22px;font-size:16px}
+header:not(.solid) .btn{background:#fff;color:var(--ink)}header:not(.solid) .btn:hover{background:var(--sun)}
 @media(max-width:1120px){header nav{display:none}}
-@media(max-width:640px){header .tel{display:none}header .in{height:68px}.logo i{width:42px}.logo b{font-size:20px}header .btn{padding:10px 16px;min-height:46px}}
-@media(max-width:380px){.logo span span{display:none}}
+@media(max-width:640px){header .tel{display:none}header .in{height:64px}.logo i{width:34px}.logo b{font-size:26px}header .btn{padding:10px 18px;min-height:44px}.draft{font-size:12px;padding:6px 12px}}
 </style>
-<p class="draft">Concept draft for Nikki Flynn, by Keres AI. Booking is a preview: nothing you enter is sent.</p>
-<header id="top"><div class="in">
-  <a class="logo" href="#top" aria-label="Home Safe Therapy Solutions, back to top"><i></i><span><b>Home Safe</b><span>Therapy Solutions</span></span></a>
-  <nav aria-label="Main"><a href="#rooms">At home</a><a href="#services">Services</a><a href="#nikki">Meet Nikki</a><a href="#area">Where we go</a><a href="#questions">Questions</a></nav>
+<header id="top"><p class="draft">Concept draft for Nikki Flynn, by Keres AI. Booking is a preview: nothing you enter is sent.</p><div class="in">
+  <a class="logo" href="#top" aria-label="Home Safe Therapy Solutions, back to top"><i class="house"></i><b>Home Safe</b></a>
+  <nav aria-label="Main"><a href="#rooms">Room by room</a><a href="#services">Services</a><a href="#nikki">Meet Nikki</a><a href="#area">Where we go</a><a href="#questions">Questions</a></nav>
   <a class="tel" href="tel:+19735872581">(973) 587-2581</a>
   <a class="btn" href="#book">Book a visit</a>
 </div></header>
 
 <main id="main">
 <style>
-.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
-.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);min-height:min(820px,calc(100svh - 190px));align-items:center}
-.hero .copy{position:relative;z-index:2;padding-block:40px 56px}
-.hero .who{font-size:20px;font-weight:600;color:#fff}
-h1{font-size:clamp(66px,10.2vw,164px);line-height:.84;letter-spacing:-.04em;margin:18px 0 28px -.04em}
-h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;padding-left:.04em}h1 span>span{padding:0;margin:0;animation:up 1s var(--out) both}h1 span:nth-child(2)>span{animation-delay:.08s}h1 span:nth-child(3)>span{animation-delay:.16s}
-@keyframes up{from{transform:translateY(105%)}}
-.hero .copy>p.lead{font-size:clamp(19px,1.5vw,23px);line-height:1.5;max-width:27em}
-.hero .go{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:32px}.hero .go a:not(.btn){font-weight:700;font-size:19px;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--sun);padding:10px 0}
-.hero .btn:hover{background:#fff;color:var(--navy)}
-.fig{position:relative;align-self:end;height:100%;min-height:560px}
-.fig .house{position:absolute;left:8%;right:3%;bottom:0;top:34px;background:var(--sun);clip-path:var(--house);animation:rise 1.1s var(--out) both}
-@keyframes rise{from{transform:translateY(100%)}}
-.fig img{position:absolute;bottom:0;left:50%;width:min(118%,820px);max-width:none;transform:translateX(-49%);animation:nik 1.1s .18s var(--out) both}
-@keyframes nik{from{transform:translate(-49%,60%);opacity:0}}
-.badge{position:absolute;z-index:3;left:-2%;bottom:14px;width:134px;height:134px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;text-decoration:none}
-.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}.badge text{fill:#fff;font:700 12.4px Gabarito,sans-serif}
-.badge i{width:50px;aspect-ratio:654/609;background:var(--sun);-webkit-mask:var(--m-house) center/contain no-repeat;mask:var(--m-house) center/contain no-repeat}
-@keyframes spin{to{transform:rotate(360deg)}}
-.tick{background:var(--sun);color:var(--navy);overflow:hidden;position:relative;z-index:4}
-.tick div{display:flex;width:max-content;animation:slide 48s linear infinite}.tick:hover div{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(-50%)}}
-.tick ul{display:flex;flex:none}.tick li{display:flex;align-items:center;font:800 clamp(21px,1.9vw,27px)/1 Gabarito,sans-serif;padding:21px 0;white-space:nowrap}
-.tick li::after{content:"";width:18px;height:18px;margin-inline:30px;background:var(--teal);clip-path:var(--house)}
-@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}.hero .copy{padding-block:26px 0}.hero .who{font-size:17px}h1{margin:12px 0 18px -.04em;font-size:clamp(66px,19.5vw,150px)}.hero .go{margin-top:22px}.fig{min-height:0;height:auto;aspect-ratio:1/.93;max-width:620px;width:100%;margin:10px auto 0}.fig .house{left:6%;right:4%;top:0}.fig img{width:112%}.badge{width:112px;height:112px;left:-6px;bottom:16px}.badge i{width:38px}}
-@media(max-width:900px){.hero .copy{display:contents}.hero .who{order:1;padding-top:22px}.hero h1{order:2;font-size:clamp(54px,15.5vw,120px);margin-bottom:6px}.fig{order:3;aspect-ratio:1/.8;margin-top:4px}.fig img{width:95%;transform:translateX(-50%)}@keyframes nik{from{transform:translate(-50%,60%);opacity:0}}.hero .lead{order:4;margin-top:22px}.hero .go{order:5;margin-bottom:44px}}
-@media(max-width:480px){.hero .go .btn{width:100%}.hero .go a:not(.btn){padding:2px 0}}
+/* the walk-through: a film fixed behind, chapters scroll over it */
+.walk{position:relative;background:var(--deep);color:#fff}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.stage video,.stage .po{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage .sh{position:absolute;inset:0;background:linear-gradient(180deg,#0c1d1fb3 0,#0c1d1f00 26%,#0c1d1f00 50%,#0c1d1fd9 100%),linear-gradient(90deg,#0c1d1f80 0,#0c1d1f00 55%)}
+.rail{position:absolute;left:max(20px,4.4vw);bottom:clamp(24px,4vh,44px);display:flex;gap:clamp(14px,2vw,30px);font-size:14px;z-index:2}
+.rail li{display:grid;gap:8px;min-width:clamp(90px,9vw,140px);opacity:.6;transition:opacity .4s}.rail li.on{opacity:1}
+.rail i{height:2px;background:#ffffff40;position:relative;overflow:hidden}.rail i::after{content:"";position:absolute;inset:0;background:var(--sun);transform-origin:0 50%;transform:scaleX(var(--p,0))}
+.chs{position:relative;z-index:3;margin-top:-100vh;margin-top:-100svh}
+.chp{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px max(20px,4.4vw)}
+.intro{position:relative;align-items:flex-end;padding-bottom:clamp(120px,18vh,190px)}
+.intro>div{text-shadow:0 1px 24px #0c1d1f80}
+.intro .k{color:var(--sun)}
+h1{font-size:clamp(76px,12.4vw,204px);line-height:.86;letter-spacing:-.035em;margin:22px 0 0 -.03em}
+h1 em{color:#fff}
+.intro .lead{font-size:clamp(19px,1.5vw,22px);max-width:30em;margin-top:28px;color:#eef2ee}
+.intro .go{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;margin-top:34px}
+.hint{position:absolute;right:max(20px,4.4vw);bottom:clamp(24px,4vh,44px);font-size:13px;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:12px;z-index:4}
+.hint::after{content:"";width:1.5px;height:42px;background:linear-gradient(#fff,#fff0);animation:drip 2.2s var(--out) infinite}@keyframes drip{from{transform:scaleY(0);transform-origin:0 0}50%{transform:scaleY(1);transform-origin:0 0}51%{transform-origin:0 100%}to{transform:scaleY(0);transform-origin:0 100%}}
+.card{margin-left:auto;width:min(520px,100%);background:#f4efe6f5;color:var(--ink);border-radius:22px;padding:clamp(28px,3vw,46px);box-shadow:0 30px 80px #0006}
+@supports (backdrop-filter:blur(1px)){.card{background:#f4efe6e6;backdrop-filter:blur(18px)}}
+.card .n{font:italic 400 22px/1 var(--serif);color:var(--teal)}
+.card h3{font-size:clamp(40px,3.8vw,60px);margin-top:12px}.card>p{margin-top:14px;font-size:19px}
+.card ul{margin-top:20px;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:18px}.card li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;color:#3e4b48}.card li::before{content:"";width:8px;height:8px;margin-top:10px;border-radius:50%;background:var(--teal)}
+.outro{min-height:60vh;align-items:flex-end;padding-bottom:110px}
+.outro p{font:400 clamp(34px,3.6vw,56px)/1.05 var(--serif);max-width:18em}
+@media(max-width:900px){.stage .sh{background:linear-gradient(180deg,#0c1d1fa6 0,#0c1d1f59 30%,#0c1d1fcc 62%,#0c1d1ff2 100%)}.rail{display:none}.chp{align-items:flex-end;padding:96px 16px 40px}.card{margin:0;width:100%}.intro{padding-bottom:110px}.hint{right:16px;bottom:30px}h1{font-size:clamp(64px,19vw,140px)}.intro .go .btn{flex:1 1 220px}}
 </style>
-<section class="hero"><div class="in">
-  <div class="copy">
-    <p class="who">In-home occupational therapy in northern New Jersey</p>
-    <h1><span><span>Thrive</span></span> <span><span>where</span></span> <span><span>you live.</span></span></h1>
-    <p class="lead">Nikki Flynn, MS, OTR/L, comes to your house and works on the real thing: your tub, your stairs, your kitchen. Medicare and Medicare Advantage accepted.</p>
-    <div class="go"><a class="btn" href="#book">Book a visit</a><a href="tel:+19735872581">Call or text (973) 587-2581</a></div>
+<section class="walk" id="rooms" aria-label="Room by room">
+  <div class="stage" aria-hidden="true"><img class="po" src="media/walk.webp" alt="" fetchpriority="high"><video id="walkv" data-src="media/walk.mp4" data-src-m="media/walk-m.mp4" poster="media/walk.webp" muted playsinline preload="none"></video><div class="sh"></div>
+    <ol class="rail"><li><i></i>01 Floors</li><li><i></i>02 Kitchen</li><li><i></i>03 Stairs</li><li><i></i>04 Bathroom</li></ol></div>
+  <div class="chs">
+    <div class="chp intro"><div>
+      <p class="k">In-home occupational therapy · Northern New Jersey</p>
+      <h1>Thrive where<br>you <em>live.</em></h1>
+      <p class="lead">Nikki Flynn, MS, OTR/L, comes to your house and works on the real thing: your floors, your kitchen, your stairs, your tub. Medicare and Medicare Advantage accepted.</p>
+      <div class="go"><a class="btn sun" href="#book">Book a visit</a><a class="btn line" href="tel:+19735872581">Call or text (973) 587-2581</a></div>
+    </div><p class="hint" aria-hidden="true">Scroll through the house</p></div>
+    <article class="chp" data-ch="0"><div class="card"><p class="n">01 — Floors &amp; hallways</p><h3>Rugs, cords, dogs and cats</h3><p>The things underfoot that no clinic would ever know about.</p><ul><li>A walk through the house to find trip hazards</li><li>Simple fixes first, bigger changes only if they’re worth it</li><li>Ways to keep the pets, and keep your footing</li></ul></div></article>
+    <article class="chp" data-ch="1"><div class="card"><p class="n">02 — Kitchen</p><h3>Breakfast, made by you</h3><p>Making your own breakfast again, and having energy left to eat it.</p><ul><li>Cooking and cleaning up at a pace that works</li><li>Moving what you use most to where you can reach it</li><li>Easier grips and jar openers for sore or stiff hands</li></ul></div></article>
+    <article class="chp" data-ch="2"><div class="card"><p class="n">03 — Stairs &amp; doorways</p><h3>Your own steps, your own railing</h3><p>Practice where it counts, not on clinic stairs.</p><ul><li>Balance and strength for going up, down and out the door</li><li>Railings, lighting and thresholds checked for hazards</li><li>A plan for what to do if you fall</li></ul></div></article>
+    <article class="chp" data-ch="3"><div class="card"><p class="n">04 — Bathroom &amp; bedroom</p><h3>Mornings, on your own terms</h3><p>Getting washed, dressed and off the toilet without holding your breath.</p><ul><li>Safer ways in and out of the tub or shower</li><li>Dressing and grooming, with tools that do the bending for you</li><li>Where a grab bar or a seat would really help</li></ul></div></article>
+    <div class="chp outro"><p>Every visit happens at home, because that’s where the goals are.</p></div>
   </div>
-  <div class="fig"><div class="house"></div><img src="img/nikki-cutout.webp" width="1142" height="940" alt="Nikki Flynn smiling in a navy Home Safe Therapy Solutions shirt, holding up a reacher, a long-handled sponge and dressing aids" fetchpriority="high">
-    <a class="badge" href="#book" aria-label="Book a visit"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60,60m-44,0a44,44 0 1,1 88,0a44,44 0 1,1 -88,0"/></defs><text><textPath href="#c" textLength="270">Nikki comes to you. Nikki comes to you. </textPath></text></svg><i></i></a></div>
-</div>
-<div class="tick" aria-label="At a glance"><div id="tk"><ul><li>Medicare accepted</li><li>Medicare Advantage accepted</li><li>No homebound requirement</li><li>Not a home health agency</li><li>PWR!Moves certified for Parkinson’s</li><li>Sussex, Morris and Passaic Counties</li></ul></div></div>
 </section>
 
 <style>
-.say{background:var(--navy);color:#fff}
-.say .big{font-size:clamp(38px,6vw,92px);line-height:1;max-width:14.5em}
+.say .big{font-size:clamp(40px,5.4vw,84px);line-height:1.04;max-width:16em}
 .say .big span{transition:opacity .35s}
-.say ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:clamp(56px,7vw,100px)}
-.say li{border-top:4px solid var(--sun);padding-top:22px}.say h3{font-size:clamp(28px,2.6vw,38px);line-height:1.02}.say li p{margin-top:12px;color:#cdd3e4}
+.say ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:clamp(56px,7vw,104px)}
+.say li{border-top:1px solid var(--ink);padding-top:22px}.say h3{font-size:clamp(30px,2.6vw,40px)}.say li p{margin-top:12px;color:var(--mute)}
 @media(max-width:800px){.say ul{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="say band"><div class="in">
-  <p class="disp big" id="say">The tub got harder to climb out of. The stairs feel longer. And nobody at the clinic has ever seen your kitchen.</p>
+  <p class="k">Why at home</p>
+  <p class="disp big" id="say" style="margin-top:26px">The tub got harder to climb out of. The stairs feel longer. And nobody at the clinic has ever seen your kitchen.</p>
   <ul>
     <li><h3>You’re not a number</h3><p>You see a therapist who takes time to learn your whole story, and who remembers it next week.</p></li>
     <li><h3>No drive, no waiting room</h3><p>Visits happen at your house, during the week, with the equipment brought to you.</p></li>
@@ -126,69 +138,27 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 </div></section>
 
 <style>
-.rooms .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,120px)}
-.rooms .stick{position:sticky;top:112px;align-self:start}
-.rooms h2{font-size:clamp(44px,5.6vw,84px)}
-.plan{position:relative;width:min(100%,520px);aspect-ratio:654/609;margin-top:44px}
-.plan a{position:absolute;background:#d3dbe0;transition:background .45s}.plan a:hover{background:var(--sky)}.plan a.on{background:var(--teal)}
-.q-bath{-webkit-mask:var(--m-bath) center/100% 100% no-repeat;mask:var(--m-bath) center/100% 100% no-repeat}.q-pets{-webkit-mask:var(--m-pets) center/100% 100% no-repeat;mask:var(--m-pets) center/100% 100% no-repeat}.q-kitchen{-webkit-mask:var(--m-kitchen) center/100% 100% no-repeat;mask:var(--m-kitchen) center/100% 100% no-repeat}.q-stairs{-webkit-mask:var(--m-stairs) center/100% 100% no-repeat;mask:var(--m-stairs) center/100% 100% no-repeat}
-.plan .q-bath{left:0;top:0;width:48%;height:51.6%}.plan .q-pets{left:52.9%;top:0;width:47.1%;height:51.6%}.plan .q-kitchen{left:10.5%;top:57.6%;width:37.6%;height:42.4%}.plan .q-stairs{left:53%;top:57.5%;width:37%;height:42.5%}
-.room{padding-block:clamp(28px,4vw,56px);border-bottom:2px solid var(--line)}.room:first-child{padding-top:0}.room:last-child{border:0}
-.room i{display:none;background:var(--teal);width:92px;height:92px;margin-bottom:18px}
-.room h3{font-size:clamp(34px,3.8vw,56px)}.room>p{margin-top:16px;font-size:20px}
-.room ul{margin-top:18px;display:grid;gap:10px}.room li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:14px;color:var(--mute)}.room li::before{content:"";width:14px;height:14px;margin-top:8px;background:var(--sun);clip-path:var(--house)}
-@media(max-width:860px){.rooms .in{grid-template-columns:minmax(0,1fr)}.rooms .stick{position:static}.plan{display:none}.room i{display:block}}
-</style>
-<section class="rooms band" id="rooms"><div class="in">
-  <div class="stick"><h2>Therapy for the house you actually have.</h2>
-    <div class="plan" id="plan"><a class="q-bath on" href="#r-bath" aria-label="Bathroom and bedroom"></a><a class="q-pets" href="#r-pets" aria-label="Floors, rugs and pets"></a><a class="q-kitchen" href="#r-kitchen" aria-label="Kitchen"></a><a class="q-stairs" href="#r-stairs" aria-label="Stairs and doorways"></a></div></div>
-  <div>
-    <article class="room" id="r-bath"><i class="q-bath"></i><h3>Bathroom and bedroom</h3><p>Getting washed, dressed and off the toilet without holding your breath.</p><ul><li>Safer ways in and out of the tub or shower</li><li>Dressing and grooming, with tools that do the bending for you</li><li>Where a grab bar or a seat would really help</li></ul></article>
-    <article class="room" id="r-kitchen"><i class="q-kitchen"></i><h3>Kitchen</h3><p>Making your own breakfast again, and having energy left to eat it.</p><ul><li>Cooking and cleaning up at a pace that works</li><li>Moving what you use most to where you can reach it</li><li>Easier grips and jar openers for sore or stiff hands</li></ul></article>
-    <article class="room" id="r-stairs"><i class="q-stairs"></i><h3>Stairs and doorways</h3><p>Practice on your own steps, with your own railing.</p><ul><li>Balance and strength for going up, down and out the door</li><li>Railings, lighting and thresholds checked for hazards</li><li>A plan for what to do if you fall</li></ul></article>
-    <article class="room" id="r-pets"><i class="q-pets"></i><h3>Rugs, cords, dogs and cats</h3><p>The things underfoot that no clinic would ever know about.</p><ul><li>A walk through the house to find trip hazards</li><li>Simple fixes first, bigger changes only if they’re worth it</li><li>Ways to keep the pets, and keep your footing</li></ul></article>
-  </div>
-</div></section>
-
-<style>
-.film{background:var(--paper);padding-bottom:clamp(72px,10vw,150px)}
-.film .wr{position:relative}
-.film .fr{position:relative;height:min(86vh,880px);overflow:hidden;transform-origin:50% 0;transform:scale(var(--fs,1));border-radius:calc(var(--fr,0)*1px);background:#d9d4cc}
-.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%}
-.film .cap{position:absolute;right:max(20px,4vw);bottom:clamp(28px,4vw,64px);width:min(560px,calc(100% - 40px));background:var(--sun);color:var(--navy);padding:clamp(26px,3vw,46px);border-radius:16px;box-shadow:0 24px 60px #131c3a40}
-.film h2{font-size:clamp(42px,5vw,82px)}.film .cap p{margin-top:16px;font-size:20px}
-@media(max-width:700px){.film .fr{height:auto;aspect-ratio:4/5}.film .cap{position:relative;right:auto;bottom:auto;width:auto;margin:-72px 16px 0}}
-</style>
-<section class="film" aria-labelledby="film-h"><div class="wr">
-  <div class="fr" id="film"><video data-src="media/film-kitchen.mp4" data-src-m="media/film-kitchen-m.mp4" poster="media/film-kitchen.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
-  <div class="cap"><h2 id="film-h">Breakfast, made by you.</h2><p>That’s the kind of goal Nikki works on: the everyday things you want back, practiced in your own kitchen.</p></div>
-</div></section>
-
-<style>
-.serv{background:var(--sun)}
-.serv h2{max-width:9em}
-.sv{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,110px);margin-top:clamp(40px,5vw,72px)}
-.serv ol{border-top:4px solid var(--navy)}
-.serv li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px 22px;padding-block:clamp(26px,3vw,40px);border-bottom:2px solid #131c3a40;cursor:default}
-.serv .no{display:grid;place-items:center;width:64px;height:60px;padding-top:12px;clip-path:var(--house);background:#131c3a1f;color:var(--navy);font:800 22px/1 Gabarito,sans-serif;transition:background .45s,color .45s;grid-row:span 2}
-.serv li.on .no{background:var(--navy);color:var(--sun)}
-.serv h3{font-size:clamp(34px,3.6vw,56px);transition:color .4s}.serv li.on h3{color:var(--teal-d)}
-.serv li p{font-size:19px;max-width:30em}
-.serv li .pic,.serv li .mk{display:none}
-.sv-fig{position:sticky;top:120px;align-self:start;aspect-ratio:.92;clip-path:var(--house);background:var(--navy)}
-.sv-fig>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .7s var(--out),transform 1.4s var(--out)}
+.serv{background:var(--paper)}
+.sv{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,110px);margin-top:clamp(44px,5vw,80px)}
+.serv ol{border-top:1px solid var(--ink)}
+.serv li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:6px 20px;padding-block:clamp(26px,3vw,40px);border-bottom:1px solid var(--line);cursor:default}
+.serv .no{font:italic 400 26px/1.4 var(--serif);color:var(--mute);grid-row:span 2;transition:color .4s}.serv li.on .no{color:var(--teal)}
+.serv h3{font-size:clamp(38px,3.8vw,62px);transition:color .4s}.serv li.on h3{color:var(--teal)}
+.serv li p{font-size:19px;max-width:30em;color:var(--mute)}
+.serv li .pic{display:none}
+.sv-fig{position:sticky;top:128px;align-self:start;aspect-ratio:.86;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--sand);isolation:isolate}
+.sv-fig>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s var(--out),transform 1.6s var(--out)}
 .sv-fig>.on{opacity:1;transform:none}
-.sv-fig .pw{object-fit:contain;padding:24% 20% 14%;background:#fff}
-.sv-fig .mk,.serv li .mk{background:var(--teal);place-items:center;padding-top:14%}.sv-fig .mk{display:grid}
-.sv-fig .mk i,.serv li .mk i{width:46%;aspect-ratio:654/609;background:#fff;-webkit-mask:var(--m-house) center/contain no-repeat;mask:var(--m-house) center/contain no-repeat}
+.sv-fig .pw{object-fit:contain;padding:26% 20% 16%;background:#fff}
 @media(max-width:900px){.sv{grid-template-columns:minmax(0,1fr)}.sv-fig{display:none}
- .serv li{grid-template-columns:54px minmax(0,1fr);gap:8px 16px}.serv .no{width:50px;height:46px;font-size:18px;padding-top:9px;grid-row:auto}
+ .serv li{grid-template-columns:44px minmax(0,1fr);gap:6px 12px}.serv .no{grid-row:auto;font-size:22px}
  .serv li p{grid-column:1/-1}
- .serv li .pic,.serv li .mk{display:block;grid-column:1/-1;width:100%;height:clamp(190px,52vw,300px);object-fit:cover;margin-top:14px;border-radius:0 0 10px 10px;clip-path:polygon(50% 0,100% 16%,100% 100%,0 100%,0 16%)}
- .serv li .mk{display:grid}.serv li .pic.pw{object-fit:contain;background:#fff;padding:32px 0 18px}}
+ .serv li .pic{display:block;grid-column:1/-1;width:100%;height:clamp(200px,56vw,320px);object-fit:cover;margin-top:16px;border-radius:200px 200px 14px 14px}
+ .serv li .pic.pw{object-fit:contain;background:#fff;padding:36px 0 18px}}
 </style>
 <section class="serv band" id="services"><div class="in">
-  <h2>What Nikki can help with</h2>
+  <p class="k">Services</p>
+  <h2 style="margin-top:22px">What Nikki can <em>help</em> with</h2>
   <div class="sv">
   <ol id="svl">
     <li class="on"><span class="no" aria-hidden="true">01</span><h3>Daily living skills</h3><p>Hands-on training in dressing, grooming, cooking and running the house, so the everyday stuff feels doable and safe.</p><img class="pic" src="media/sv-transfer.webp" width="760" height="826" alt="" loading="lazy" style="object-position:50% 40%"></li>
@@ -197,36 +167,37 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
     <li><span class="no" aria-hidden="true">04</span><h3>Chronic conditions</h3><p>Therapy for arthritis, stroke and neurological conditions, aimed at easing symptoms and keeping you moving.</p><img class="pic" src="media/sv-stretch.webp" width="760" height="826" alt="" loading="lazy" style="object-position:50% 30%"></li>
     <li><span class="no" aria-hidden="true">05</span><h3>Caregiver training</h3><p>If you’re the one helping, Nikki teaches you how to do it with confidence, without wearing yourself out.</p><img class="pic" src="media/sv-hands.webp" width="760" height="826" alt="" loading="lazy" style="object-position:50% 55%"></li>
   </ol>
-  <div class="sv-fig" aria-hidden="true"><video class="on" data-src="media/sv-transfer.mp4" poster="media/sv-transfer.webp" muted loop playsinline preload="none" style="object-position:50% 50%"></video><img src="img/first-visit.webp" alt="" loading="lazy" style="object-position:62% 30%"><img class="pw" src="img/pwr-badge.png" alt="" loading="lazy"><video data-src="media/sv-stretch.mp4" poster="media/sv-stretch.webp" muted loop playsinline preload="none" style="object-position:50% 50%"></video><video data-src="media/sv-hands.mp4" poster="media/sv-hands.webp" muted loop playsinline preload="none" style="object-position:50% 50%"></video></div>
+  <div class="sv-fig" aria-hidden="true"><video class="on" data-src="media/sv-transfer.mp4" poster="media/sv-transfer.webp" muted loop playsinline preload="none"></video><img src="img/first-visit.webp" alt="" loading="lazy" style="object-position:62% 30%"><img class="pw" src="img/pwr-badge.png" alt="" loading="lazy"><video data-src="media/sv-stretch.mp4" poster="media/sv-stretch.webp" muted loop playsinline preload="none"></video><video data-src="media/sv-hands.mp4" poster="media/sv-hands.webp" muted loop playsinline preload="none"></video></div>
   </div>
 </div></section>
 
 <style>
-.care{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);background:var(--navy);color:#fff}
-.care img{width:100%;height:100%;min-height:min(80vh,780px);object-fit:cover;object-position:66% 30%;order:2}
-.care .in{align-self:center;padding-block:64px;padding-left:max(4vw,calc((100vw - 1400px)/2 + 4vw))}.care h2{font-size:clamp(46px,6.6vw,108px)}.care p{max-width:26em;margin:24px 0 32px;font-size:21px}.care .btn:hover{background:#fff;color:var(--navy)}
-@media(max-width:860px){.care{grid-template-columns:minmax(0,1fr)}.care img{order:0;min-height:0;aspect-ratio:1.2}.care .in{padding:48px 20px 64px}}
+.care{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);background:var(--deep);color:#fff}
+.care img{width:100%;height:100%;min-height:min(82vh,800px);object-fit:cover;object-position:66% 30%;order:2}
+.care .in{align-self:center;padding-block:72px;padding-left:max(4.4vw,calc((100vw - 1400px)/2 + 4.4vw))}
+.care .k{color:var(--sun)}.care h2{margin-top:22px}.care h2 em{color:var(--sun)}
+.care p:not(.k){max-width:26em;margin:26px 0 34px;font-size:20px;color:#dfe6e3}
+@media(max-width:860px){.care{grid-template-columns:minmax(0,1fr)}.care img{order:0;min-height:0;aspect-ratio:1.15}.care .in{padding:56px 20px 72px}}
 </style>
-<section class="care"><img src="img/caregiver.webp" width="1266" height="841" alt="An older woman in a cream cardigan laughing with a younger woman who has an arm around her" loading="lazy"><div class="in"><h2>Looking out for Mom or Dad?</h2><p>You can set up the first visit for a parent or spouse, be there when Nikki comes, and learn how to help between visits.</p><a class="btn" href="#book">Book for a parent</a></div></section>
+<section class="care"><img src="img/caregiver.webp" width="1266" height="841" alt="An older woman in a cream cardigan laughing with a younger woman who has an arm around her" loading="lazy"><div class="in"><p class="k">For families</p><h2>Looking out for <em>Mom</em> or Dad?</h2><p>You can set up the first visit for a parent or spouse, be there when Nikki comes, and learn how to help between visits.</p><a class="btn sun" href="#book">Book for a parent</a></div></section>
 
 <style>
-.fit{background:#eaf6f8}
 .fit .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,5vw,96px);align-items:start}
-.fit h2{font-size:clamp(46px,5.8vw,88px)}.fit .sub{font-size:20px;margin-top:18px;max-width:30em}
-.fit fieldset{margin-top:clamp(26px,3vw,38px)}.fit legend{font:800 clamp(23px,1.9vw,28px)/1.2 Gabarito,sans-serif;margin-bottom:14px}
-.fit form{background:none;padding:0;border-radius:0;margin-top:clamp(8px,1vw,16px)}
-.fit .ch span{background:#fff;min-height:54px;font-size:18px}
-.res{position:sticky;top:112px;background:var(--navy);color:#fff;border-radius:20px;padding:clamp(28px,3.2vw,52px);min-height:420px}
-.res .k{font-weight:700;color:var(--sun);font-size:17px}
-.res h3{font-size:clamp(32px,3vw,46px);margin-top:10px}.res ul{display:grid;gap:16px;margin-top:26px}
-.res li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:14px;font-size:19px;animation:pop .6s var(--out) both}.res li::before{content:"";width:18px;height:18px;margin-top:6px;background:var(--sun);clip-path:var(--house)}
+.fit .sub{font-size:20px;margin-top:20px;max-width:30em;color:var(--mute)}
+.fit form{background:none;padding:0;border-radius:0;margin-top:clamp(10px,1vw,18px)}
+.fit fieldset{margin-top:clamp(28px,3vw,40px)}.fit legend{font:400 clamp(28px,2.2vw,34px)/1.15 var(--serif);margin-bottom:14px}
+.fit .ch span{background:var(--paper);min-height:54px;font-size:18px}
+.res{position:sticky;top:120px;background:var(--deep);color:#fff;border-radius:24px;padding:clamp(30px,3.2vw,54px);min-height:440px}
+.res .k{color:var(--sun)}
+.res h3{font-size:clamp(38px,3.4vw,54px);margin-top:14px}.res ul{display:grid;gap:16px;margin-top:26px}
+.res li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:14px;font-size:19px;animation:pop .6s var(--out) both}.res li::before{content:"";width:9px;height:9px;margin-top:11px;border-radius:50%;background:var(--sun)}
 @keyframes pop{from{opacity:0;transform:translateY(10px)}}
-.res .btn{margin-top:32px;width:100%}.res .btn:hover{background:#fff;color:var(--navy)}.res .em{color:#cdd3e4;margin-top:14px;font-size:19px}
-.res .ghost{display:grid;gap:14px;margin-top:28px}.res .ghost i{height:18px;border-radius:9px;background:#ffffff14}.res .ghost i:nth-child(2){width:80%}.res .ghost i:nth-child(3){width:62%}
+.res .btn{margin-top:32px;width:100%}.res .em{color:#c9d3d0;margin-top:14px;font-size:18px;text-align:center}
+.res .ghost{display:grid;gap:14px;margin-top:30px}.res .ghost i{height:16px;border-radius:9px;background:#ffffff14}.res .ghost i:nth-child(2){width:80%}.res .ghost i:nth-child(3){width:62%}
 @media(max-width:900px){.fit .in{grid-template-columns:minmax(0,1fr)}.res{position:static;min-height:0}}
 </style>
 <section class="fit band" id="fit"><div class="in">
-  <div><h2>Is in-home OT right for you?</h2><p class="sub">Four quick questions. Your answers stay on this page and fill in the booking form for you.</p>
+  <div><p class="k">A quick check</p><h2 style="margin-top:22px">Is in-home OT <em>right</em> for you?</h2><p class="sub">Four quick questions. Your answers stay on this page and fill in the booking form for you.</p>
     <form id="fitf" novalidate>
       <fieldset><legend>Who is it for?</legend><div class="ch"><label><input type="radio" name="fw" value="Me"><span>Me</span></label><label><input type="radio" name="fw" value="A parent or spouse"><span>A parent or spouse</span></label><label><input type="radio" name="fw" value="My child"><span>My child</span></label></div></fieldset>
       <fieldset><legend>What’s gotten harder? Pick any.</legend><div class="ch"><label><input type="checkbox" name="fn" value="Bathing and dressing"><span>Bathing and dressing</span></label><label><input type="checkbox" name="fn" value="Stairs and balance"><span>Stairs and balance</span></label><label><input type="checkbox" name="fn" value="Kitchen and meals"><span>Kitchen and meals</span></label><label><input type="checkbox" name="fn" value="Parkinson’s"><span>Parkinson’s</span></label><label><input type="checkbox" name="fn" value="After a stroke"><span>After a stroke</span></label><label><input type="checkbox" name="fn" value="Arthritis"><span>Arthritis</span></label></div></fieldset>
@@ -237,19 +208,20 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 </div></section>
 
 <style>
-.how{background:var(--teal);color:#fff}
+.how{background:var(--sand)}
 .how ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:clamp(44px,6vw,84px)}
-.how li b{display:grid;place-items:center;width:104px;height:104px;background:#fff;color:var(--teal);clip-path:var(--house);font:800 48px/1 Gabarito,sans-serif;padding-top:20px}
-.how h3{font-size:clamp(28px,2.5vw,38px);margin-top:24px}.how li p{margin-top:12px}
+.how li b{display:block;font:italic 400 clamp(72px,7vw,120px)/.8 var(--serif);color:var(--teal)}
+.how h3{font-size:clamp(32px,2.6vw,42px);margin-top:20px}.how li p{margin-top:12px;color:var(--mute)}
 @media(min-width:1001px){
  .how ol{display:block;margin-top:clamp(48px,5vw,80px)}
- .how li{position:sticky;top:calc(118px + var(--i)*30px);display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:0 clamp(32px,4vw,72px);align-items:center;min-height:330px;margin-bottom:34px;padding:clamp(40px,4vw,64px);border-radius:20px;background:#fff;color:var(--navy);box-shadow:0 -14px 44px #0b4b5859;transform-origin:50% 0;transform:scale(var(--k,1));transition:transform .2s linear}
- .how li:nth-child(2){background:var(--sky)}.how li:nth-child(3){background:var(--sun)}.how li:nth-child(4){background:var(--navy);color:#fff;margin-bottom:0}
- .how li b{width:170px;height:160px;font-size:76px;padding-top:34px;background:var(--teal);color:#fff}.how li:nth-child(4) b{background:var(--sun);color:var(--navy)}
- .how h3{font-size:clamp(46px,4.4vw,72px);margin:0}.how li p{margin:0;font-size:21px;max-width:24em}}
-@media(max-width:1000px){.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.how ol{grid-template-columns:minmax(0,1fr);gap:30px}.how li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 18px}.how li b{width:76px;height:76px;font-size:34px;padding-top:14px;grid-row:span 2}.how h3{margin-top:6px}}
+ .how li{position:sticky;top:calc(124px + var(--i)*30px);display:grid;grid-template-columns:220px minmax(0,1fr) minmax(0,1fr);gap:0 clamp(32px,4vw,72px);align-items:center;min-height:320px;margin-bottom:34px;padding:clamp(40px,4vw,64px);border-radius:26px;background:var(--paper);box-shadow:0 -16px 50px #1d2a2c1f;transform-origin:50% 0;transform:scale(var(--k,1));transition:transform .2s linear}
+ .how li:nth-child(2){background:var(--cream)}.how li:nth-child(3){background:var(--teal);color:#fff}.how li:nth-child(4){background:var(--deep);color:#fff;margin-bottom:0}
+ .how li:nth-child(n+3) b{color:var(--sun)}.how li:nth-child(n+3) p{color:#dbe4e1}
+ .how li b{font-size:170px}
+ .how h3{font-size:clamp(50px,4.4vw,74px);margin:0}.how li p{margin:0;font-size:20px;max-width:24em}}
+@media(max-width:1000px){.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.how ol{grid-template-columns:minmax(0,1fr);gap:34px}.how li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:0 14px}.how li b{font-size:84px;grid-row:span 2}.how h3{margin-top:4px}}
 </style>
-<section class="how band" id="how"><div class="in"><h2>Four steps to a safer home</h2><ol>
+<section class="how band" id="how"><div class="in"><p class="k">How it works</p><h2 style="margin-top:22px">Four steps to a <em>safer</em> home</h2><ol>
   <li style="--i:0"><b>1</b><h3>Book or call</h3><p>Pick a time online, or call or text. Tell us what’s gotten hard and what insurance you have.</p></li>
   <li style="--i:1"><b>2</b><h3>First visit</h3><p>Nikki goes over your health history, your home and your goals, and does a full assessment.</p></li>
   <li style="--i:2"><b>3</b><h3>Your plan</h3><p>You get a treatment plan written for you, with how often to meet and what to work on.</p></li>
@@ -258,29 +230,30 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 
 <style>
 .nik .in{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:clamp(48px,7vw,120px);align-items:center}
-.nik .ph{position:relative;max-width:520px;width:100%;margin-inline:auto;aspect-ratio:.72}.nik .ph::before{content:"";position:absolute;inset:0;transform:translate(22px,calc(22px + var(--py,0px)));background:var(--sun);clip-path:polygon(50% 0,100% 18%,100% 100%,0 100%,0 18%)}
-.nik .ph img{position:relative;width:100%;height:100%;object-fit:cover;object-position:30% 0;clip-path:polygon(50% 0,100% 18%,100% 100%,0 100%,0 18%)}
-.nik h2{font-size:clamp(52px,7.4vw,116px)}.nik .cr{font-weight:700;font-size:21px;margin-top:20px;color:var(--teal)}.nik .tx{display:grid;gap:18px;margin-top:22px;font-size:20px;max-width:36em}
-.nik dl{display:grid;gap:0;margin:34px 0 0;border-top:3px solid var(--navy)}.nik dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:15px 0;border-bottom:2px solid var(--line)}.nik dt{font-weight:700}.nik dd{margin:0;color:var(--mute)}
-@media(max-width:860px){.nik .in{grid-template-columns:minmax(0,1fr)}.nik .ph{max-width:400px;margin-left:0;width:calc(100% - 22px)}}@media(max-width:520px){.nik dl div{grid-template-columns:minmax(0,1fr)}}
+.nik .ph{position:relative;max-width:520px;width:100%;margin-inline:auto;aspect-ratio:.72}
+.nik .ph img{width:100%;height:100%;object-fit:cover;object-position:30% 0;border-radius:999px 999px 20px 20px;transform:translateY(var(--py,0px))}
+.nik .st{position:absolute;left:-46px;bottom:90px;width:150px;height:150px;border-radius:50%;background:var(--sun);display:grid;place-items:center;text-align:center;font:400 24px/1.02 var(--serif);transform:rotate(-8deg);box-shadow:0 18px 40px #1d2a2c2e}
+.nik .cr{font-size:20px;margin-top:20px;color:var(--teal);font-weight:700}.nik .tx{display:grid;gap:18px;margin-top:24px;font-size:20px;max-width:36em}
+.nik dl{display:grid;margin:36px 0 0;border-top:1px solid var(--ink)}.nik dl div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 20px;padding:16px 0;border-bottom:1px solid var(--line)}.nik dt{font-weight:700}.nik dd{margin:0;color:var(--mute)}
+@media(max-width:860px){.nik .in{grid-template-columns:minmax(0,1fr)}.nik .ph{max-width:380px;margin-left:auto;margin-right:0;width:calc(100% - 40px)}.nik .st{width:118px;height:118px;font-size:20px;left:-30px}}@media(max-width:520px){.nik dl div{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="nik band" id="nikki"><div class="in">
-  <div class="ph"><img src="img/nikki-portrait.webp" width="727" height="1140" alt="Nikki Flynn, occupational therapist, standing in a client’s living room" loading="lazy"></div>
-  <div><h2>Meet Nikki Flynn</h2><p class="cr">MS, OTR/L, occupational therapist</p>
+  <div class="ph"><img src="img/nikki-portrait.webp" width="727" height="1140" alt="Nikki Flynn, occupational therapist, standing in a client’s living room" loading="lazy"><p class="st" aria-hidden="true">Nikki<br>comes<br>to you</p></div>
+  <div><p class="k">Your therapist</p><h2 style="margin-top:22px">Meet Nikki <em>Flynn</em></h2><p class="cr">MS, OTR/L, occupational therapist</p>
     <div class="tx"><p>The best place to get better at living in your home is in your home. That’s why every visit happens there.</p><p>She works on what you want to get back to, whether that’s cooking for the family, walking the dog or getting through the morning on your own. Then she shows you, and the people who help you, how to keep it going.</p></div>
     <dl><div><dt>Credentials</dt><dd>Master’s degree, registered and licensed occupational therapist</dd></div><div><dt>Certified in</dt><dd>PWR!Moves therapy for Parkinson’s</dd></div><div><dt>Works with</dt><dd>People of all ages, and the family who help them</dd></div><div><dt>Accepts</dt><dd>Medicare and Medicare Advantage</dd></div></dl></div>
 </div></section>
 
 <style>
-.rev{background:var(--navy);color:#fff}
-.rev ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px);margin-top:clamp(40px,5vw,72px)}
-.rev li{background:var(--teal);padding:clamp(26px,2.6vw,42px);display:flex;flex-direction:column;gap:34px;justify-content:space-between}.rev li:nth-child(2){background:var(--sun);color:var(--navy)}.rev li:nth-child(3){background:#fff;color:var(--navy)}
-.rev li{position:relative;overflow:hidden}.rev li::before{content:"\201C";position:absolute;right:16px;bottom:-96px;font:800 220px/1 Gabarito,sans-serif;opacity:.16;pointer-events:none}
-@media(min-width:901px){.rev ul{align-items:start}.rev li:nth-child(2){margin-top:64px}.rev li:nth-child(3){margin-top:128px}.rev li{min-height:340px}}
-.rev blockquote{margin:0;font:700 clamp(29px,2.7vw,42px)/1.08 Gabarito,sans-serif;letter-spacing:-.015em}
+.rev{background:var(--deep);color:#fff}.rev .k{color:var(--sun)}.rev h2 em{color:var(--sun)}
+.rev ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,72px);margin-top:clamp(48px,6vw,96px)}
+.rev li{border-top:1px solid #ffffff40;padding-top:28px;display:flex;flex-direction:column;gap:28px}
+.rev blockquote{margin:0;font:400 clamp(32px,2.9vw,46px)/1.08 var(--serif)}
+.rev li p{color:#c9d3d0;font-size:16px;letter-spacing:.06em}
+@media(min-width:901px){.rev li:nth-child(2){margin-top:80px}.rev li:nth-child(3){margin-top:160px}}
 @media(max-width:900px){.rev ul{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="rev band" id="reviews"><div class="in"><h2>What families say</h2><ul>
+<section class="rev band" id="reviews"><div class="in"><p class="k">Kind words</p><h2 style="margin-top:22px">What families <em>say</em></h2><ul>
   <li><blockquote>“She is always on time, always follows up with text messages.”</blockquote><p>K. F.</p></li>
   <li><blockquote>“She was very kind and patient with me.”</blockquote><p>Home visit client</p></li>
   <li><blockquote>“Miss Nickie was amazing when working with my 2 yr old son.”</blockquote><p>A. C., parent</p></li>
@@ -288,126 +261,132 @@ h1 span{display:block;overflow:hidden;padding-bottom:.13em;margin-bottom:-.13em;
 
 <style>
 .area .in{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,6vw,110px);align-items:start}
-.area .l{position:sticky;top:112px}.area .k{font-size:20px;margin-top:18px;max-width:26em}
-.map{display:block;width:100%;max-width:560px;margin-top:clamp(24px,3vw,40px);overflow:visible}
-.map .bgc path{fill:#e3e8ec;stroke:#fff;stroke-width:2}
-.map .co path{fill:var(--teal);stroke:#fff;stroke-width:2.5;transition:fill .45s}
+.area .l{position:sticky;top:120px}.area .tx{font-size:20px;margin-top:20px;max-width:26em;color:var(--mute)}
+.map{display:block;width:100%;max-width:540px;margin-top:clamp(24px,3vw,40px);overflow:visible}
+.map .bgc path{fill:var(--sand);stroke:var(--cream);stroke-width:2}
+.map .co path{fill:var(--teal);stroke:var(--cream);stroke-width:2.5;transition:fill .45s}
 .map .co.on path{fill:var(--sun)}
-.map .lb{font:800 21px Gabarito,sans-serif;fill:#fff;text-anchor:middle;pointer-events:none;transition:fill .45s}.map .lb.on{fill:var(--navy)}
-.map .pin circle{fill:var(--navy)}.map .pin path{fill:var(--sun)}.map .pl{font:800 17px Gabarito,sans-serif;fill:var(--navy);paint-order:stroke;stroke:#fff;stroke-width:5px}
-.area ul{display:grid;border-top:4px solid var(--navy);position:relative;z-index:0}
-.area li{position:relative;padding-block:clamp(24px,3vw,40px);border-bottom:2px solid var(--line)}
-.area li::before{content:"";position:absolute;inset:0 -2vw;background:#fff4d1;transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s var(--out);z-index:-1}.area li.on::before{transform:none}
-.area h3{font-size:clamp(52px,6.4vw,108px);color:var(--teal);line-height:.86}.area li p{font-size:20px;margin-top:14px}
-.area .nt{margin-top:28px;font-size:20px}
+.map .lb{font:400 26px var(--serif);fill:#fff;text-anchor:middle;pointer-events:none;transition:fill .45s}.map .lb.on{fill:var(--ink)}
+.map .pin circle{fill:var(--ink)}.map .pin path{fill:var(--sun)}.map .pl{font:700 16px "Atkinson Hyperlegible Next",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--cream);stroke-width:5px}
+.area ul{display:grid;border-top:1px solid var(--ink);position:relative;z-index:0}
+.area li{position:relative;padding-block:clamp(26px,3vw,42px);border-bottom:1px solid var(--line)}
+.area li::before{content:"";position:absolute;inset:0 -2vw;background:var(--sand);transform:scaleY(0);transform-origin:50% 100%;transition:transform .5s var(--out);z-index:-1;border-radius:12px}.area li.on::before{transform:none}
+.area h3{font-size:clamp(58px,6.8vw,112px);line-height:.9}.area li p{font-size:19px;margin-top:12px;color:var(--mute)}
+.area .nt{margin-top:28px;font-size:19px}
 @media(max-width:860px){.area .in{grid-template-columns:minmax(0,1fr)}.area .l{position:static}.map{max-width:440px}}
 </style>
 <section class="area band" id="area"><div class="in">
-  <div class="l"><h2>Where we go</h2><p class="k">Home base is Franklin, in Sussex County. Nikki drives to you across three counties.</p><svg class="map" viewBox="0 0 600 560" role="img" aria-label="Map of northern New Jersey. Sussex, Morris and Passaic Counties are highlighted. Home base is Franklin, in Sussex County."><g class="bgc"><path d="M453.7,135.5L507.1,165.8L509.1,167.0L532.6,180.8L591.8,215.8L596.0,218.2L600.0,218.3L589.0,266.5L588.2,269.0L584.7,279.8L581.9,288.1L579.8,292.5L575.1,302.4L557.5,338.8L543.6,323.5L530.8,333.1L483.9,346.0L488.0,338.6L487.4,335.9L488.9,326.8L491.9,325.7L483.6,252.0L484.4,247.8L486.8,237.0L473.5,226.4L473.1,230.5L427.5,203.2L453.7,135.5Z"/><path d="M476.0,365.2L475.4,371.0L477.3,376.6L497.9,375.9L497.8,392.1L499.8,396.5L495.1,403.7L488.8,413.9L459.1,406.5L449.5,394.0L420.5,384.9L413.5,390.2L411.6,390.1L410.0,389.6L408.7,388.9L407.7,387.5L406.7,386.8L404.2,386.8L402.3,388.0L394.5,383.1L388.9,377.5L381.1,374.6L398.3,274.0L427.4,279.1L432.4,287.0L438.4,288.8L491.9,325.7L488.9,326.8L487.4,335.9L488.0,338.6L483.9,346.0L483.5,350.0L480.1,355.5L479.2,358.3L476.6,362.4L476.0,365.2Z"/><path d="M557.5,338.8L554.6,344.6L551.0,352.0L547.2,359.8L545.1,364.1L540.2,392.7L533.8,391.9L528.0,400.9L519.4,407.8L513.5,414.3L510.2,422.7L511.4,426.5L508.3,428.9L485.8,433.6L477.5,432.3L478.0,431.2L481.3,425.8L488.8,413.9L495.1,403.7L499.8,396.5L497.8,392.1L497.9,375.9L477.3,376.6L475.4,371.0L476.0,365.2L476.6,362.4L479.2,358.3L480.1,355.5L483.5,350.0L483.7,347.1L530.8,333.1L543.6,323.5L557.5,338.8Z"/><path d="M219.6,386.6L224.8,468.7L193.0,527.0L208.8,565.5L159.2,612.5L121.8,616.2L82.1,578.1L77.1,576.4L66.4,569.2L65.2,566.3L61.1,546.8L63.2,507.8L63.6,503.7L62.6,497.5L62.0,494.0L47.5,478.5L39.7,475.2L31.4,473.8L25.9,475.3L6.3,465.5L6.0,464.2L107.9,391.8L143.9,345.2L219.6,386.6Z"/><path d="M193.0,527.0L224.8,468.7L219.6,386.6L296.9,363.2L300.0,373.5L309.2,381.3L310.1,391.8L316.2,400.0L306.7,418.2L311.6,428.9L317.6,428.5L320.7,422.9L329.7,420.6L329.6,419.0L336.2,417.8L340.2,414.5L364.4,432.2L360.4,442.0L350.8,453.0L339.2,459.4L315.2,492.3L315.7,493.7L316.6,495.0L320.9,498.9L322.7,500.2L324.5,501.8L326.8,505.6L340.8,525.0L327.2,535.1L325.5,537.3L267.6,595.7L268.6,593.6L266.2,589.6L220.7,595.2L208.8,565.5L193.0,527.0Z"/><path d="M102.3,169.2L107.9,163.4L108.6,160.0L190.0,258.2L199.7,270.0L143.9,345.2L107.9,391.8L6.0,464.2L3.3,453.8L1.5,447.9L0.0,403.5L3.4,367.1L14.8,351.3L18.4,350.9L25.0,353.1L31.8,353.7L43.7,343.2L69.0,301.5L70.0,298.0L69.3,294.1L39.5,245.1L38.5,239.8L38.2,235.8L33.2,235.2L31.3,232.5L33.6,222.0L43.4,214.1L51.5,209.1L61.7,204.9L69.7,200.1L76.5,195.6L81.5,190.7L102.3,169.2Z"/><path d="M326.8,505.6L324.5,501.8L322.7,500.2L320.9,498.9L316.6,495.0L315.7,493.7L315.2,492.3L339.2,459.4L342.2,461.7L351.1,460.7L356.9,459.9L360.8,459.6L368.3,458.6L370.7,458.4L380.7,457.6L412.5,453.6L418.0,463.9L433.2,457.6L435.2,458.4L437.9,458.9L445.3,459.7L452.9,456.5L456.7,462.3L455.7,473.3L453.1,482.9L451.5,484.9L445.4,483.7L437.6,489.5L436.3,494.0L438.7,506.9L428.6,520.1L427.8,522.6L426.5,526.6L428.9,536.7L431.5,541.0L443.0,545.2L448.4,547.9L386.2,629.6L378.0,638.3L376.9,639.8L370.9,647.8L371.2,653.2L364.5,656.7L340.4,670.3L329.6,669.1L289.2,640.1L267.6,595.7L325.0,537.9L327.2,535.1L340.8,525.0L326.8,505.6Z"/><path d="M456.7,462.3L452.9,456.5L445.3,459.7L437.9,458.9L435.2,458.4L433.2,457.6L418.0,463.9L412.5,453.6L380.7,457.6L370.7,458.4L368.3,458.6L360.8,459.6L356.9,459.9L351.1,460.7L342.2,461.7L339.2,459.4L350.8,453.0L360.4,442.0L364.4,432.2L340.2,414.5L381.1,374.6L388.9,377.5L394.5,383.1L402.3,388.0L404.2,386.8L406.7,386.8L407.7,387.5L408.7,388.9L410.0,389.6L411.6,390.1L413.1,390.3L420.5,384.9L449.5,394.0L459.1,406.5L488.8,413.9L481.3,425.8L478.0,431.2L477.5,432.3L468.5,430.8L466.2,431.1L464.8,432.4L458.8,440.2L456.7,462.3Z"/></g><g class="co" data-c="Sussex"><path d="M107.4,158.4L105.2,153.6L128.6,132.9L147.4,107.0L154.2,90.1L155.5,80.3L154.2,77.9L156.8,70.2L167.4,48.6L171.2,42.6L186.9,23.3L202.5,12.7L233.1,0.0L341.8,66.2L371.8,85.9L384.0,93.3L321.1,164.5L320.2,165.2L305.9,181.1L252.3,264.1L199.7,270.0L190.0,258.2L108.8,159.6L107.4,158.4Z"/></g><g class="co" data-c="Morris"><path d="M199.7,270.0L252.3,264.1L305.9,181.1L320.2,165.2L321.1,164.5L398.2,214.3L407.1,215.4L409.5,217.5L413.9,214.9L427.4,279.1L398.3,274.0L381.1,374.6L340.2,414.5L336.2,417.8L329.6,419.0L329.7,420.6L320.7,422.9L317.6,428.5L311.6,428.9L306.7,418.2L316.2,400.0L310.1,391.8L309.2,381.3L300.0,373.5L296.9,363.2L219.6,386.6L143.9,345.2L199.7,270.0Z"/></g><g class="co" data-c="Passaic"><path d="M444.0,130.0L453.7,135.5L427.5,203.2L473.1,230.5L473.5,226.4L486.8,237.0L484.4,247.8L483.6,251.5L491.9,325.7L438.4,288.8L432.4,287.0L427.4,279.1L413.9,214.9L409.5,217.5L407.1,215.4L398.2,214.3L321.1,164.5L383.8,93.6L444.0,130.0Z"/></g><text class="lb" data-c="Sussex" x="196" y="112">Sussex</text><text class="lb" data-c="Morris" x="306" y="322">Morris</text><text class="lb" data-c="Passaic" x="392" y="152">Passaic</text><g class="pin" transform="translate(285.5 142.8)"><circle r="15"/><path d="M0-8 8-2.5V8H-8V-2.5Z"/></g><text class="pl" x="263.5" y="148.8" text-anchor="end">Franklin</text></svg></div>
+  <div class="l"><p class="k">Service area</p><h2 style="margin-top:22px">Where we <em>go</em></h2><p class="tx">Home base is Franklin, in Sussex County. Nikki drives to you across three counties.</p><svg class="map" viewBox="0 0 600 560" role="img" aria-label="Map of northern New Jersey. Sussex, Morris and Passaic Counties are highlighted. Home base is Franklin, in Sussex County."><g class="bgc"><path d="M453.7,135.5L507.1,165.8L509.1,167.0L532.6,180.8L591.8,215.8L596.0,218.2L600.0,218.3L589.0,266.5L588.2,269.0L584.7,279.8L581.9,288.1L579.8,292.5L575.1,302.4L557.5,338.8L543.6,323.5L530.8,333.1L483.9,346.0L488.0,338.6L487.4,335.9L488.9,326.8L491.9,325.7L483.6,252.0L484.4,247.8L486.8,237.0L473.5,226.4L473.1,230.5L427.5,203.2L453.7,135.5Z"/><path d="M476.0,365.2L475.4,371.0L477.3,376.6L497.9,375.9L497.8,392.1L499.8,396.5L495.1,403.7L488.8,413.9L459.1,406.5L449.5,394.0L420.5,384.9L413.5,390.2L411.6,390.1L410.0,389.6L408.7,388.9L407.7,387.5L406.7,386.8L404.2,386.8L402.3,388.0L394.5,383.1L388.9,377.5L381.1,374.6L398.3,274.0L427.4,279.1L432.4,287.0L438.4,288.8L491.9,325.7L488.9,326.8L487.4,335.9L488.0,338.6L483.9,346.0L483.5,350.0L480.1,355.5L479.2,358.3L476.6,362.4L476.0,365.2Z"/><path d="M557.5,338.8L554.6,344.6L551.0,352.0L547.2,359.8L545.1,364.1L540.2,392.7L533.8,391.9L528.0,400.9L519.4,407.8L513.5,414.3L510.2,422.7L511.4,426.5L508.3,428.9L485.8,433.6L477.5,432.3L478.0,431.2L481.3,425.8L488.8,413.9L495.1,403.7L499.8,396.5L497.8,392.1L497.9,375.9L477.3,376.6L475.4,371.0L476.0,365.2L476.6,362.4L479.2,358.3L480.1,355.5L483.5,350.0L483.7,347.1L530.8,333.1L543.6,323.5L557.5,338.8Z"/><path d="M219.6,386.6L224.8,468.7L193.0,527.0L208.8,565.5L159.2,612.5L121.8,616.2L82.1,578.1L77.1,576.4L66.4,569.2L65.2,566.3L61.1,546.8L63.2,507.8L63.6,503.7L62.6,497.5L62.0,494.0L47.5,478.5L39.7,475.2L31.4,473.8L25.9,475.3L6.3,465.5L6.0,464.2L107.9,391.8L143.9,345.2L219.6,386.6Z"/><path d="M193.0,527.0L224.8,468.7L219.6,386.6L296.9,363.2L300.0,373.5L309.2,381.3L310.1,391.8L316.2,400.0L306.7,418.2L311.6,428.9L317.6,428.5L320.7,422.9L329.7,420.6L329.6,419.0L336.2,417.8L340.2,414.5L364.4,432.2L360.4,442.0L350.8,453.0L339.2,459.4L315.2,492.3L315.7,493.7L316.6,495.0L320.9,498.9L322.7,500.2L324.5,501.8L326.8,505.6L340.8,525.0L327.2,535.1L325.5,537.3L267.6,595.7L268.6,593.6L266.2,589.6L220.7,595.2L208.8,565.5L193.0,527.0Z"/><path d="M102.3,169.2L107.9,163.4L108.6,160.0L190.0,258.2L199.7,270.0L143.9,345.2L107.9,391.8L6.0,464.2L3.3,453.8L1.5,447.9L0.0,403.5L3.4,367.1L14.8,351.3L18.4,350.9L25.0,353.1L31.8,353.7L43.7,343.2L69.0,301.5L70.0,298.0L69.3,294.1L39.5,245.1L38.5,239.8L38.2,235.8L33.2,235.2L31.3,232.5L33.6,222.0L43.4,214.1L51.5,209.1L61.7,204.9L69.7,200.1L76.5,195.6L81.5,190.7L102.3,169.2Z"/><path d="M326.8,505.6L324.5,501.8L322.7,500.2L320.9,498.9L316.6,495.0L315.7,493.7L315.2,492.3L339.2,459.4L342.2,461.7L351.1,460.7L356.9,459.9L360.8,459.6L368.3,458.6L370.7,458.4L380.7,457.6L412.5,453.6L418.0,463.9L433.2,457.6L435.2,458.4L437.9,458.9L445.3,459.7L452.9,456.5L456.7,462.3L455.7,473.3L453.1,482.9L451.5,484.9L445.4,483.7L437.6,489.5L436.3,494.0L438.7,506.9L428.6,520.1L427.8,522.6L426.5,526.6L428.9,536.7L431.5,541.0L443.0,545.2L448.4,547.9L386.2,629.6L378.0,638.3L376.9,639.8L370.9,647.8L371.2,653.2L364.5,656.7L340.4,670.3L329.6,669.1L289.2,640.1L267.6,595.7L325.0,537.9L327.2,535.1L340.8,525.0L326.8,505.6Z"/><path d="M456.7,462.3L452.9,456.5L445.3,459.7L437.9,458.9L435.2,458.4L433.2,457.6L418.0,463.9L412.5,453.6L380.7,457.6L370.7,458.4L368.3,458.6L360.8,459.6L356.9,459.9L351.1,460.7L342.2,461.7L339.2,459.4L350.8,453.0L360.4,442.0L364.4,432.2L340.2,414.5L381.1,374.6L388.9,377.5L394.5,383.1L402.3,388.0L404.2,386.8L406.7,386.8L407.7,387.5L408.7,388.9L410.0,389.6L411.6,390.1L413.1,390.3L420.5,384.9L449.5,394.0L459.1,406.5L488.8,413.9L481.3,425.8L478.0,431.2L477.5,432.3L468.5,430.8L466.2,431.1L464.8,432.4L458.8,440.2L456.7,462.3Z"/></g><g class="co" data-c="Sussex"><path d="M107.4,158.4L105.2,153.6L128.6,132.9L147.4,107.0L154.2,90.1L155.5,80.3L154.2,77.9L156.8,70.2L167.4,48.6L171.2,42.6L186.9,23.3L202.5,12.7L233.1,0.0L341.8,66.2L371.8,85.9L384.0,93.3L321.1,164.5L320.2,165.2L305.9,181.1L252.3,264.1L199.7,270.0L190.0,258.2L108.8,159.6L107.4,158.4Z"/></g><g class="co" data-c="Morris"><path d="M199.7,270.0L252.3,264.1L305.9,181.1L320.2,165.2L321.1,164.5L398.2,214.3L407.1,215.4L409.5,217.5L413.9,214.9L427.4,279.1L398.3,274.0L381.1,374.6L340.2,414.5L336.2,417.8L329.6,419.0L329.7,420.6L320.7,422.9L317.6,428.5L311.6,428.9L306.7,418.2L316.2,400.0L310.1,391.8L309.2,381.3L300.0,373.5L296.9,363.2L219.6,386.6L143.9,345.2L199.7,270.0Z"/></g><g class="co" data-c="Passaic"><path d="M444.0,130.0L453.7,135.5L427.5,203.2L473.1,230.5L473.5,226.4L486.8,237.0L484.4,247.8L483.6,251.5L491.9,325.7L438.4,288.8L432.4,287.0L427.4,279.1L413.9,214.9L409.5,217.5L407.1,215.4L398.2,214.3L321.1,164.5L383.8,93.6L444.0,130.0Z"/></g><text class="lb" data-c="Sussex" x="196" y="112">Sussex</text><text class="lb" data-c="Morris" x="306" y="322">Morris</text><text class="lb" data-c="Passaic" x="392" y="152">Passaic</text><g class="pin" transform="translate(285.5 142.8)"><circle r="15"/><path d="M0-8 8-2.5V8H-8V-2.5Z"/></g><text class="pl" x="263.5" y="148.8" text-anchor="end">Franklin</text></svg></div>
   <div><ul>
     <li data-c="Sussex"><h3>Sussex</h3><p>Franklin, Newton, Sparta, Vernon, Hamburg, Hardyston, Wantage, Andover, Byram, Hopatcong and nearby</p></li>
     <li data-c="Morris"><h3>Morris</h3><p>Morristown, Denville, Rockaway, Dover, Randolph, Parsippany, Jefferson, Roxbury, Kinnelon, Montville and nearby</p></li>
     <li data-c="Passaic"><h3>Passaic</h3><p>West Milford, Ringwood, Wanaque, Bloomingdale, Pompton Lakes, Wayne, Totowa, Little Falls, Clifton and nearby</p></li>
-  </ul><p class="nt">Not sure if you’re in range? Call or text <a href="tel:+19735872581">(973) 587-2581</a>.</p></div>
+  </ul><p class="nt">Not sure if you’re in range? Call or text <a class="ul" href="tel:+19735872581">(973) 587-2581</a>.</p></div>
 </div></section>
 
 <style>
-.faq{background:#eaf6f8}
-.faq .in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:clamp(32px,6vw,100px)}.faq h2{font-size:clamp(44px,5.6vw,84px)}
-.faq .l{position:sticky;top:112px;align-self:start}
-.faq details{border-top:2px solid var(--line)}.faq details:last-child{border-bottom:2px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 24px;gap:20px;align-items:center;padding:24px 0;font:700 clamp(23px,2vw,29px)/1.15 Gabarito,sans-serif}.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font:700 38px/1 Gabarito,sans-serif;color:var(--teal);text-align:center;transition:transform .3s}.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 44px 28px 0;font-size:19px;max-width:38em}
+.faq{background:var(--paper)}
+.faq .in{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);gap:clamp(32px,6vw,100px)}
+.faq .l{position:sticky;top:120px;align-self:start}
+.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:20px;align-items:center;padding:26px 0;font:400 clamp(27px,2.2vw,34px)/1.12 var(--serif)}.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 36px/1 "Atkinson Hyperlegible Next",sans-serif;color:var(--teal);text-align:center;transition:transform .35s var(--out)}.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 48px 30px 0;font-size:19px;max-width:38em;color:var(--mute)}
 @media(max-width:860px){.faq .in{grid-template-columns:minmax(0,1fr)}.faq .l{position:static}}
 </style>
-<section class="faq band" id="questions"><div class="in"><h2 class="l">Good questions to ask first</h2><div id="faq"><!--FAQ--></div></div></section>
+<section class="faq band" id="questions"><div class="in"><div class="l"><p class="k">Questions</p><h2 style="margin-top:22px">Good questions to <em>ask</em> first</h2></div><div id="faq"><!--FAQ--></div></div></section>
 
 <style>
-.book{background:var(--teal);color:#fff}
+.book{background:var(--deep);color:#fff}.book .k{color:var(--sun)}.book h2 em{color:var(--sun)}
 .book .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:start}
-.book h2{font-size:clamp(56px,8vw,124px)}.book .lead{font-size:21px;margin-top:24px;max-width:30em}
-.book .ct{margin-top:36px;display:grid;gap:4px;font-size:19px}.book .ct a.n{font:800 clamp(38px,3.6vw,54px)/1.05 Gabarito,sans-serif;text-decoration:none}
-form{background:#fff;color:var(--navy);border-radius:14px;padding:clamp(22px,3vw,44px)}
-.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:26px}.bar i{height:8px;background:#dfe6ea;border-radius:2px}.bar i.on{background:var(--sun)}
-form h3{font-size:clamp(30px,2.8vw,42px);outline:0}form .sub{color:var(--mute);margin-top:8px}
+.book .lead{font-size:20px;margin-top:24px;max-width:30em;color:#dfe6e3}
+.book .ct{margin-top:38px;display:grid;gap:6px;font-size:18px}.book .ct a.n{font:400 clamp(44px,4vw,62px)/1.05 var(--serif);text-decoration:none}
+form{background:var(--paper);color:var(--ink);border-radius:24px;padding:clamp(24px,3vw,46px)}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:26px}.bar i{height:6px;background:var(--sand);border-radius:3px}.bar i.on{background:var(--teal)}
+form h3{font-size:clamp(34px,3vw,46px);outline:0}form .sub{color:var(--mute);margin-top:8px}
 fieldset{border:0;padding:0;margin:26px 0 0}legend,.lb{font-weight:700;padding:0;margin-bottom:10px;display:block}
 .ch{display:flex;flex-wrap:wrap;gap:10px}.ch label{position:relative;cursor:pointer}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.ch span{display:grid;place-items:center;min-height:50px;padding:8px 18px;border:2px solid #b5c0cc;border-radius:8px;font-weight:600;font-size:17px;text-align:center}.ch label:hover span{border-color:var(--teal)}.ch input:checked+span{background:var(--teal);border-color:var(--teal);color:#fff}.ch input:focus-visible+span{outline:3px solid var(--sun);outline-offset:3px}
-.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.days span{min-height:72px;padding:6px 2px;line-height:1.2;font-size:16px}.days b{font:800 24px/1 Gabarito,sans-serif;display:block}
-input.t,select.t{width:100%;min-height:56px;border:2px solid #8e9bab;border-radius:8px;padding:10px 14px;font:inherit;background:#fff;color:inherit}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.note{background:#fff4d1;border-radius:8px;padding:14px 18px;margin-top:20px;font-size:17px}
+.ch span{display:grid;place-items:center;min-height:50px;padding:8px 20px;border:1.5px solid #b9b3a6;border-radius:99px;font-weight:600;font-size:17px;text-align:center;transition:background .2s,border-color .2s,color .2s}.ch label:hover span{border-color:var(--teal)}.ch input:checked+span{background:var(--teal);border-color:var(--teal);color:#fff}.ch input:focus-visible+span{outline:3px solid var(--sun);outline-offset:3px}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}.days span{min-height:76px;padding:6px 2px;line-height:1.2;font-size:15px;border-radius:16px}.days b{font:400 28px/1 var(--serif);display:block}
+input.t,select.t{width:100%;min-height:56px;border:1.5px solid #8f8a7e;border-radius:12px;padding:10px 14px;font:inherit;background:#fff;color:inherit}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.note{background:#fff4d1;border-radius:12px;padding:14px 18px;margin-top:20px;font-size:17px}
 .ck{display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px;margin-top:20px;font-size:16px;line-height:1.45}.ck input{width:24px;height:24px;accent-color:var(--teal);margin:0}
 .err{color:#a3152a;font-weight:700;margin-top:18px}.err:empty{display:none}
-.nav{display:flex;gap:14px;margin-top:30px}.nav .btn{flex:1}.nav .bk{flex:none;background:none;color:var(--navy);text-decoration:underline;text-underline-offset:4px;padding-inline:14px}.nav .bk:hover{background:#eef2f4;color:var(--navy)}
-.sum{margin:24px 0 0}.sum div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:2px solid var(--line)}.sum dt{font-weight:700}.sum dd{margin:0}
-@media(max-width:900px){.book .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}form{margin-inline:-8px}.ch span{padding-inline:14px}.days{gap:6px}}
+.nav{display:flex;gap:14px;margin-top:30px}.nav .btn{flex:1}.nav .bk{flex:none;background:none;color:var(--ink);text-decoration:underline;text-underline-offset:4px;padding-inline:14px}.nav .bk:hover{background:var(--sand)}
+.sum{margin:24px 0 0}.sum div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}.sum dt{font-weight:700}.sum dd{margin:0}
+@media(max-width:900px){.book .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}form{margin-inline:-8px}.ch span{padding-inline:15px}.days{gap:6px}}
 </style>
 <section class="book band" id="book"><div class="in">
-  <div><h2>Let’s find a time</h2><p class="lead">Booking takes about two minutes. If you’d rather talk to a person, call or text.</p>
-    <div class="ct"><a class="n" href="tel:+19735872581">(973) 587-2581</a><a href="mailto:nikki@myhomesafetherapy.com">nikki@myhomesafetherapy.com</a><span>Monday to Friday, 9am to 6pm</span></div></div>
+  <div><p class="k">Book</p><h2 style="margin-top:22px">Let’s find a <em>time</em></h2><p class="lead">Booking takes about two minutes. If you’d rather talk to a person, call or text.</p>
+    <div class="ct"><a class="n" href="tel:+19735872581">(973) 587-2581</a><a class="ul" href="mailto:nikki@myhomesafetherapy.com">nikki@myhomesafetherapy.com</a><span>Monday to Friday, 9am to 6pm</span></div></div>
   <form id="f" novalidate aria-live="polite"><noscript>Please call or text (973) 587-2581 to book.</noscript></form>
 </div></section>
 </main>
 
 <style>
-footer{background:var(--navy);color:#fff;overflow:hidden;padding-top:clamp(56px,6vw,90px)}
-footer .g{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:36px 48px}footer h3{font-size:24px;margin-bottom:14px}footer li{padding:5px 0}footer a{text-underline-offset:4px;text-decoration-color:#ffffff66}
-footer .w{font-size:20.6vw;line-height:.8;letter-spacing:-.045em;white-space:nowrap;margin-top:clamp(50px,6vw,90px);color:var(--sun);text-align:center}
-footer .s{font-size:15px;line-height:1.5;color:#cdd3e4;padding-block:28px 36px;display:grid;gap:10px}
+footer{background:var(--ink);color:#fff;overflow:hidden;padding-top:clamp(64px,7vw,104px)}
+footer .g{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:36px 48px}footer h3{font-size:30px;margin-bottom:14px}footer li{padding:5px 0}footer a{text-underline-offset:4px;text-decoration-color:#ffffff66}footer p,footer li{color:#d5dcda}
+footer .w{font:italic 400 21vw/.8 var(--serif);letter-spacing:-.03em;white-space:nowrap;margin-top:clamp(50px,6vw,90px);color:var(--sun);text-align:center}
+footer .s{font-size:14px;line-height:1.5;color:#aeb8b5;padding-block:28px 36px;display:grid;gap:10px}
 @media(max-width:760px){footer .g{grid-template-columns:minmax(0,1fr)}}
-.mob{display:none}@media(max-width:640px){.mob{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:2px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .35s var(--out),visibility .35s}.mob.on{transform:none;visibility:visible}.mob .btn{min-height:52px;padding:8px}footer .s{padding-bottom:100px}}
+.mob{display:none}@media(max-width:640px){.mob{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--cream);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .35s var(--out),visibility .35s}.mob.on{transform:none;visibility:visible}.mob .btn{min-height:52px;padding:8px}footer .s{padding-bottom:100px}}
 </style>
 <footer><div class="in"><div class="g">
   <div><h3>Home Safe Therapy Solutions</h3><p>Occupational therapy at home in Sussex, Morris and Passaic Counties, New Jersey.</p></div>
   <div><h3>Contact</h3><ul><li>Call or text <a href="tel:+19735872581">(973) 587-2581</a></li><li>Fax (973) 352-6453</li><li><a href="mailto:nikki@myhomesafetherapy.com">nikki@myhomesafetherapy.com</a></li><li>Monday to Friday, 9am to 6pm</li></ul></div>
   <div><h3>Policies</h3><ul><li><a href="https://myhomesafetherapy.com/">Billing, price transparency, privacy and non-discrimination notices</a> stay linked here, carried over from the current site.</li></ul></div>
 </div></div>
-<p class="disp w" aria-hidden="true">Home Safe</p>
+<p class="w" aria-hidden="true">Home Safe</p>
 <div class="in s"><p>This website is for general information and isn’t medical advice. Results vary from person to person. In an emergency, call 911.</p><p>© 2026 Home Safe Therapy Solutions</p></div></footer>
-<div class="mob" id="mob"><a class="btn navy" href="tel:+19735872581">Call</a><a class="btn" href="#book">Book a visit</a></div>
+<div class="mob" id="mob"><a class="btn line" href="tel:+19735872581" style="color:var(--ink)">Call</a><a class="btn" href="#book">Book a visit</a></div>
 
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// ticker: second copy for a seamless loop
-const u=$('#tk').firstElementChild.cloneNode(true);u.setAttribute('aria-hidden','true');$('#tk').append(u);
+const wide=matchMedia('(min-width:1001px)'),narrow=matchMedia('(max-width:900px)').matches;
+// the walk-through film: scrubbed by scroll on desktop, played on phones, a still under reduced motion
+const walk=$('#rooms'),wv=$('#walkv'),cards=$$('.chp[data-ch]'),rail=$$('.rail li'),scrub=!calm&&!narrow;
+let wT=0,wC=0,wRun=0;
+if(!calm){wv.src=narrow?wv.dataset.srcM:wv.dataset.src;if(scrub){wv.preload='auto';wv.load();wv.addEventListener('loadeddata',()=>{$('.stage .po').style.opacity=0})}else{wv.play().then(()=>{$('.stage .po').style.opacity=0}).catch(()=>{})}}
+const wStep=()=>{wRun=0;if(!wv.duration)return;wC+=(wT-wC)*.16;if(Math.abs(wT-wC)<.004)wC=wT;try{wv.currentTime=wC}catch(e){}if(wC!==wT)wRun=requestAnimationFrame(wStep)};
 // statement lights up word by word
 const say=$('#say');if(!calm){const t=say.textContent;say.textContent='';t.split(' ').forEach(w=>{const s=document.createElement('span');s.textContent=w;say.append(s,' ')})}
-const words=[...say.children],rooms=$$('.room'),quads=$$('#plan a');let tick=0;
+const words=[...say.children];let tick=0;
 // headings rise word by word; groups fade up once, then stay
 if(!calm){
- $$('main h2,footer .w').forEach(h=>{const t=h.textContent.trim().split(/\s+/);h.setAttribute('aria-label',h.textContent.trim());h.textContent='';t.forEach((w,i)=>{const o=document.createElement('span'),n=document.createElement('span');o.className='mw';o.setAttribute('aria-hidden','true');n.textContent=w;n.style.setProperty('--d',i);o.append(n);h.append(o,' ')})});
- ['.say li','.room','.serv li','.care .in>*','.nik .ph','.nik .tx,.nik dl','.rev li','.area li'].forEach(q=>$$(q).forEach((e,i)=>{e.classList.add('rv');e.style.setProperty('--d',e.parentElement===($$(q)[0]||{}).parentElement?i%5:0)}));
- const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+ $$('main h2,footer .w').forEach(h=>{const nodes=[...h.childNodes];h.setAttribute('aria-label',h.textContent.trim());h.textContent='';let i=0;nodes.forEach(nd=>{const em=nd.nodeType===1&&nd.tagName==='EM';(nd.textContent.trim().split(/\s+/)).filter(Boolean).forEach(w=>{const o=document.createElement('span'),n=document.createElement(em?'em':'span');o.className='mw';o.setAttribute('aria-hidden','true');n.textContent=w;n.style.setProperty('--d',i++);o.append(n);h.append(o,' ')})})});
+ ['.say li','.serv li','.care .in>*','.fit form fieldset','.nik .ph','.nik .tx,.nik dl','.rev li','.area li','.faq details'].forEach(q=>$$(q).forEach((e,i)=>{e.classList.add('rv');e.style.setProperty('--d',i%5)}));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
  $$('.rv,main h2,footer .w').forEach(e=>io.observe(e));
 }
-// services: the big photo follows the row you're reading (or pointing at)
-const svl=$$('#svl li'),svf=$$('.sv-fig>*');let svHover=-1;
-// video: never under reduced motion; load only when close; play only while in view
-const narrow=matchMedia('(max-width:700px)').matches,vload=v=>{if(!v.src&&!calm){v.src=(narrow&&v.dataset.srcM)||v.dataset.src}},vplay=v=>{if(calm)return;vload(v);v.play().catch(()=>{})};
-const svFig=$('.sv-fig');let svCur=-1,svNear=false;
+// video helpers: never under reduced motion; load only when close; play only while in view
+const vplay=v=>{if(calm)return;if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})};
+if(!scrub&&!calm)new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?wv.play().catch(()=>{}):wv.pause())).observe(walk);
+// services: the big picture follows the row you're reading (or pointing at)
+const svl=$$('#svl li'),svf=$$('.sv-fig>*'),svFig=$('.sv-fig');let svHover=-1,svCur=-1,svNear=false;
 const svSet=n=>{svl.forEach((l,i)=>l.classList.toggle('on',i===n));svf.forEach((f,i)=>{f.classList.toggle('on',i===n);if(f.tagName==='VIDEO')(i===n&&svNear)?vplay(f):f.pause()});svCur=n};
 new IntersectionObserver(es=>es.forEach(e=>{svNear=e.isIntersecting&&getComputedStyle(svFig).display!=='none';const c=svCur;svCur=-1;svSet(c<0?0:c)}),{rootMargin:'40% 0px'}).observe(svFig);
-const film=$('#film'),fv=$('#film video');new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?vplay(fv):fv.pause()),{rootMargin:'30% 0px'}).observe(film);
+svl.forEach((l,i)=>{l.addEventListener('pointerenter',()=>{svHover=i;svSet(i)});l.addEventListener('pointerleave',()=>{svHover=-1;req()})});
 // county rows light up their county on the map
 const cos=$$('.area li'),cMap=$$('.map [data-c]');let coHover=-1;
 const coSet=n=>{const c=cos[n]?.dataset.c;cos.forEach((l,i)=>l.classList.toggle('on',i===n));cMap.forEach(g=>g.classList.toggle('on',g.dataset.c===c))};
 cos.forEach((l,i)=>{l.addEventListener('pointerenter',()=>{coHover=i;coSet(i)});l.addEventListener('pointerleave',()=>{coHover=-1;req()})});
 $$('.map .co').forEach(g=>{g.addEventListener('pointerenter',()=>{coHover=cos.findIndex(l=>l.dataset.c===g.dataset.c);coSet(coHover)});g.addEventListener('pointerleave',()=>{coHover=-1;req()})});
-svl.forEach((l,i)=>{l.addEventListener('pointerenter',()=>{svHover=i;svSet(i)});l.addEventListener('pointerleave',()=>{svHover=-1;req()})});
-const steps=$$('.how li'),secs=$$('main section[id]'),navs=$$('header nav a'),ph=$('.nik .ph'),wide=matchMedia('(min-width:1001px)');
-const paint=()=>{tick=0;const h=innerHeight,r=say.getBoundingClientRect(),p=(h*.86-r.top)/(r.height+h*.3);
- words.forEach((w,i)=>w.style.opacity=p>=(i+.3)/words.length?1:.24);
- let cur=rooms[0];rooms.forEach(a=>{if(a.getBoundingClientRect().top<h*.5)cur=a});quads.forEach(q=>q.classList.toggle('on',q.hash==='#'+cur.id));
+const steps=$$('.how li'),secs=$$('main section[id]'),navs=$$('header nav a'),ph=$('.nik .ph img'),hd=$('header');
+const paint=()=>{tick=0;const h=innerHeight;
+ const wr=walk.getBoundingClientRect(),wp=Math.min(1,Math.max(0,-wr.top/Math.max(1,wr.height-h)));
+ if(scrub&&wv.duration){wT=wp*(wv.duration-.06);if(!wRun)wRun=requestAnimationFrame(wStep)}
+ let ci=-1;cards.forEach((c,i)=>{if(c.getBoundingClientRect().top<h*.62)ci=i});
+ rail.forEach((r,i)=>{r.classList.toggle('on',i===ci);const c=cards[i].getBoundingClientRect();r.firstChild.style.setProperty('--p',Math.min(1,Math.max(0,(h*.9-c.top)/(c.height))).toFixed(3))});
+ hd.classList.toggle('solid',wr.bottom<90);
+ const r=say.getBoundingClientRect(),p=(h*.86-r.top)/(r.height+h*.3);words.forEach((w,i)=>w.style.opacity=p>=(i+.3)/words.length?1:.2);
  if(svHover<0){let n=0;svl.forEach((l,i)=>{if(l.getBoundingClientRect().top<h*.55)n=i});if(n!==svCur)svSet(n)}
  if(coHover<0){let n=-1;cos.forEach((l,i)=>{const r3=l.getBoundingClientRect();if(r3.top<h*.62&&r3.bottom>h*.2)n=i});coSet(n)}
- if(wide.matches&&!calm){const r4=film.getBoundingClientRect(),q=Math.min(1,Math.max(0,(h-r4.top)/(h*.85)));film.style.setProperty('--fs',(.9+.1*q).toFixed(4));film.style.setProperty('--fr',(26*(1-q)).toFixed(1))}
  steps.forEach((c,i)=>{const nx=steps[i+1];let k=1;if(wide.matches&&!calm&&nx){const a=c.getBoundingClientRect(),b=nx.getBoundingClientRect(),q=Math.min(1,Math.max(0,1-(b.top-a.top)/a.height));k=1-q*.05}c.style.setProperty('--k',k)});
- if(!calm){const r2=ph.getBoundingClientRect();ph.style.setProperty('--py',Math.max(-40,Math.min(40,(h/2-(r2.top+r2.height/2))*.08))+'px')}
+ if(!calm){const r2=ph.parentElement.getBoundingClientRect();ph.style.setProperty('--py',Math.max(-30,Math.min(30,(h/2-(r2.top+r2.height/2))*.06))+'px')}
  let cs='';secs.forEach(x=>{if(x.getBoundingClientRect().top<h*.4)cs=x.id});navs.forEach(a=>a.hash==='#'+cs?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
- $('header').classList.toggle('on',scrollY>40);$('#mob').classList.toggle('on',scrollY>h*.9&&$('#book').getBoundingClientRect().top>h*.8)};
-const req=()=>{tick||=requestAnimationFrame(paint)};addEventListener('scroll',req,{passive:true});addEventListener('resize',req);paint();
+ $('#mob').classList.toggle('on',scrollY>h*.9&&$('#book').getBoundingClientRect().top>h*.8)};
+const req=()=>{tick||=requestAnimationFrame(paint)};addEventListener('scroll',req,{passive:true});addEventListener('resize',req);wv.addEventListener('loadedmetadata',req);paint();
 
 // booking preview
 const S0={step:0,who:'',need:[],town:'',ins:'',day:'',time:'',name:'',phone:'',email:'',sms:false};let S={...S0};
@@ -447,9 +426,9 @@ const fitDraw=()=>{const v=n=>(fitf.querySelector(`[name=${n}]:checked`)||{}).va
  if(i==='Medicare')L.push('With Medicare, you don’t need a referral to book the evaluation. A doctor’s referral is needed to continue after that.');
  if(i==='Medicare Advantage')L.push('Medicare Advantage is accepted. Nikki helps you check eligibility and any out-of-pocket cost before you start.');
  if(i==='Something else'||i==='Not sure')L.push('Nikki accepts Medicare and Medicare Advantage. If that’s not '+they+', or you’re not sure, call or text and she’ll talk it through.');
- fitr.innerHTML=`<p class="k">Here’s how it would work</p><h3>${w==='Me'||!w?'For you':w==='My child'?'For your child':'For your parent or spouse'}</h3><ul>${L.map((x,j)=>`<li style="animation-delay:${j*60}ms">${esc(x)}</li>`).join('')}</ul><a class="btn" href="#book" id="fitgo">Book with these answers</a><p class="em">Or call or text <a href="tel:+19735872581">(973) 587-2581</a>.</p>`};
+ fitr.innerHTML=`<p class="k">Here’s how it would work</p><h3>${w==='Me'||!w?'For you':w==='My child'?'For your child':'For your parent or spouse'}</h3><ul>${L.map((x,j)=>`<li style="animation-delay:${j*60}ms">${esc(x)}</li>`).join('')}</ul><a class="btn sun" href="#book" id="fitgo">Book with these answers</a><p class="em">Or call or text <a href="tel:+19735872581">(973) 587-2581</a>.</p>`};
 fitf.addEventListener('change',fitDraw);fitDraw();
-fitr.addEventListener('click',e=>{if(e.target.id!=='fitgo')return;const v=n=>(fitf.querySelector(`[name=${n}]:checked`)||{}).value||'';S={...S0,need:[]};S.who=FW[v('fw')]||'';S.need=[...fitf.querySelectorAll('[name=fn]:checked')].map(x=>x.value);const ins=v('fi');S.ins=ins;draw()});
+fitr.addEventListener('click',e=>{if(e.target.id!=='fitgo')return;const v=n=>(fitf.querySelector(`[name=${n}]:checked`)||{}).value||'';S={...S0,need:[]};S.who=FW[v('fw')]||'';S.need=[...fitf.querySelectorAll('[name=fn]:checked')].map(x=>x.value);S.ins=v('fi');draw()});
 hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>

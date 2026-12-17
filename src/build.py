@@ -4,7 +4,7 @@ import base64,json,html,pathlib
 D=str(pathlib.Path(__file__).resolve().parent.parent)+'/'
 s=open(D+'src/index.src.html').read()
 b=lambda f:'url(data:image/png;base64,'+base64.b64encode(open(D+'img/'+f,'rb').read()).decode()+')'
-s=s.replace('/*MASKS*/',';'.join(f'--m-{k}:{b(f)}' for k,f in dict(house='house-mark.png',bath='q-bath.png',pets='q-pets.png',kitchen='q-kitchen.png',stairs='q-stairs.png').items()))
+s=s.replace('/*MASKS*/',';'.join(f'--m-{k}:{b(f)}' for k,f in dict(house='house-mark.png').items()))
 F=[
 ("Do I need a doctor’s referral for in-home occupational therapy?","With Medicare, you don’t need a referral to contact Home Safe and have an evaluation. You do need one to continue care after the evaluation. If you’re not sure about your situation, call or text (973) 587-2581 and we’ll talk it through."),
 ("Does Medicare cover it, and what insurance do you take?","Home Safe Therapy Solutions accepts Medicare and Medicare Advantage. Share your insurance information and we’ll help you check your eligibility and any out-of-pocket cost before you start."),
